@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+progress-app/node_modules/
+
+# Build output
+progress-app/dist/
+dist/
+
+# Logs and runtime noise
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Editor/local state
+.vscode/
+!.vscode/extensions.json
+.env
+.env.*
+
+# Temporary files
+*.tmp
+*.bak
+ 
+# Student-index information
+context/shared/incoming/official/elindex_1d15a16bf6d273b3abc42812f8399523.pdf
