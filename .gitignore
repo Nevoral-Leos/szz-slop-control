@@ -6,6 +6,9 @@ progress-app/node_modules/
 progress-app/dist/
 dist/
 
+# Generated cache pdf images
+progress-app/.cache/
+
 # Logs and runtime noise
 *.log
 npm-debug.log*
