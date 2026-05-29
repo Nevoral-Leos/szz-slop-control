@@ -1,0 +1,127 @@
+24/25 1. termín
+
+1.Choose which cameras position provide less mistakes. Error(rotated) < error(parallel)
+2.What is fundamental matrix used for. Epip geometry
+3.What is true for mean shift
+4.What is false for max pooling
+5.outliners for line 50% copypasta
+6.What is sift invariant to.
+7.What is not determined from 3d reconstruction.
+8.Shift matrix copypasta
+
+Cnn architecture.
+Sfm.
+Roc/det curve.
+How would you create a mechanism to determine forest area. 
+
+
+24/25 early exam (předtermín):
+
+1) What is overfitting? (model gets better accuracy on a train test but worse and worse on test set)
+2) To find a point in 3D, is it better to have cameras next to each other in paralel or rotated by 90 degrees (it's better to be rotated)
+3) what is texture of a real object?
+   d) high number of similar primitive elements
+   false options: repeated primitive elements in a mash, polygons, ...
+4) what is FALSE for SLAM? (it has to have position in a known space)
+5) what is the result of SIFT descriptor? (vector of real numbers)
+6) what is NOT used for reconstruction of images (doppler effect)
+   other options: bluring parts of image, ...
+7) How many numbers I need to describe a circle in a Hough transform (3, context: 2 for line, 4 for elipse)
+8) Stochastic gradient descent (makes small steps in the opposite direction of gradient)
+
+Full text:
+9) intrinsic and extrinsic parameters of a camera (extrinsic is position in 3D scene, intrinsic is calibration matrix: focal length, image center, *skew*)
+10) describe inner parts of image classification CNN, e.g. VGG and add possible resolutions and channel counts  (convolution, pooling, fully connected, ReLU, softmax , see image below)
+11) why our eyes see this optical ilusion - valyes vs hills? (eyes/brain assume light source from the top)
+12) Supervised vs unsupervised, provide examples of tasks and algorithms:
+Supervised uses labeled data (classes, bounding boxes, keypoints)
+  - classification (CGG, GMMs, ...)
+  - detection (YOLO, RCNN, ...)
+Unsupervised uses unlabeled data and tries to understand data as a whole
+  - fraud detection (clustering + outlier detection)
+  - context learning (complete masked input)
+  
+  
+  
+23/24 1. Termin
+
+Sift surf etc co je vystupom ich deskriptoru - vektor real cisiel
+Sliding window detectors (e.g Adaaboost) - fast and weak clasiffiers bla bla
+Orotovat 2d bod matica sa opakovalo z minulych rokov
+Time complexity hough transform
+Ransac pre kruznicu 50% outliners what are odds that it will be found in on interation - 2^-3
+Bayes na co sa pouziva zas recyklat z minulych rokov
+Normalized cross corelation - invariant to luminance changes ( nieco take)
+overfitting - model dobre preformuje na train datasete ale zle na new test samples
+
+to bolo abcd a full text:
+
+SORT popisat a porovnat s deep sort v com sa to lisi
+
+Popisat proces Structure from Motion
+
+Popisat jednoduchu CNN co sa deje s channelmi a co sa deje s rozlisenim v spatial space postupne, jedno sa zvysuje jedno znizuje, jake vrstvy su v cnn pool,flatten,conv, a este nejake picovinky
+
+Obrazok s valcom a dvoma blokmi co maju rovnaku farbu, popisat preco to take vnimame ze to ma inu farbu aj ked vlastne nema
+
+
+20/21 exams (jump to message, there's more than in pin):
+1st term
+Přesně si nepamatuju, ale cca takto:
+1. část 8x3b test a,b,c,d,e
+1)Jak pracuje mean shift
+2)Co platí pro RANSAC
+3)Neco s homogeni 2d transformaci co umi vyjadřit přesně nebo co :smile:
+4)Vybrat matici která posune bod na jiný
+5)Co platí pro SIFT
+6)Něco s epipolar line a projekcemi bodů
+7)Rozměr akumulátoru Hough pro kružnici
+8)Co NEplatí pro SLAM
+2. část Fulltext:7b,7b,7b,6b
+1)Rozdíl CNN oproti normální neuronové síti. 2 Operace kterýma se liší. Proč se používají pro zpracování obrázků?
+2)Jaké jsou interní parametry kamery? Napsat a uvést matici kterýma je lze reprezentovat
+3)Jak fungují detektory využívající sliding window - high level obecný princip. Jak řeší scale a rotaci objektu.
+4)Byl tam obrázek a ten stejný orotovaný, taková textura něco jako optický klam :smile: (normální vypdal jako důlky v povrchu, po otočení výstupky) a měli jsme napsat proč to člověk tak vnímá, líp to popsat neumim :smile:
+ 
+2nd term
+Otázky boli v AJ ale bolo možné písať v CZ.
+
+4 fulltext questions:
+
+1. Propose some CNN model architecture. Write which layers your architecture have, size of inputs of there layers. Define what these layers do/what are they good for and which activation function CNN use? [7points]
+
+2. Define extrinsic parameters of projection camera. What it means, how do you compute it? [7points]
+
+3. How would you fix shaken video, which was filmed by camera holded in hand. Determine under what conditions the solution fails and what errors it cannot fix. [7points]
+
+4. Something like: What expectations about the real world person have. How it can be used in image interpretation?
+-------------------------------
+
+8 abcde questions, each for 3 points
+1. What is PCA usually used for?
+a) dimensionality reduction in supervised learning
+b) dimensionality reductuon in unsupervised learning
+c) d) e) ??
+
+2. Which of the following sequences of geometric transformations rotates a 2D object represented as points in homogeneous coordinates around its center (matrix R), moves it by [0,1,0] (matrix T) and scales it (matrix S). Matrix C moves the object to the origin of the coordinate system from its original position. Matrix N scales the object to unit size. x is a point in homogeneous coordinates. ' stands for matrix inversion - e.g. C' is an inverse matrix to C.
+
+TC´SRCx should be correct
+
+3. Something about triangulation error in two view geometry?
+
+4. Computational complexity of Hough transform.
+O(cm^n-1)
+
+5. CHoose what is not true about RANSAC.
+a) you are able to compute iteration in which ransac deffinitly find solution
+b) it is used in programs for robot navigation
+c) complexity grows with more outliers
+d) compexity grows with more model parameters
+???
+
+6. Why are cascade classifiers used?
+dont remember answers but i checked something like they are very fast
+
+7. and 8. ???
+
+

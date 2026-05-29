@@ -1,0 +1,627 @@
+{
+  "schemaVersion": 1,
+  "description": "Progress tracker for SZZ topics. confidence: 0 unknown, 1 weak, 2 partial, 3 passable, 4 solid, 5 exam-ready.",
+  "lastUpdated": "2026-05-28T23:46:10.234Z",
+  "topics": [
+    {
+      "id": 1,
+      "agent": "szz-avs-hpc-architecture",
+      "status": "todo",
+      "confidence": 0,
+      "repetitions": 0,
+      "lastReviewed": null,
+      "nextReview": null,
+      "notes": ""
+    },
+    {
+      "id": 2,
+      "agent": "szz-avs-hpc-architecture",
+      "status": "todo",
+      "confidence": 0,
+      "repetitions": 0,
+      "lastReviewed": null,
+      "nextReview": null,
+      "notes": ""
+    },
+    {
+      "id": 3,
+      "agent": "szz-avs-hpc-architecture",
+      "status": "todo",
+      "confidence": 0,
+      "repetitions": 0,
+      "lastReviewed": null,
+      "nextReview": null,
+      "notes": ""
+    },
+    {
+      "id": 4,
+      "agent": "szz-avs-hpc-architecture",
+      "status": "todo",
+      "confidence": 0,
+      "repetitions": 0,
+      "lastReviewed": null,
+      "nextReview": null,
+      "notes": ""
+    },
+    {
+      "id": 5,
+      "agent": "szz-avs-hpc-architecture",
+      "status": "todo",
+      "confidence": 0,
+      "repetitions": 0,
+      "lastReviewed": null,
+      "nextReview": null,
+      "notes": ""
+    },
+    {
+      "id": 6,
+      "agent": "szz-sui-ai-ml",
+      "status": "todo",
+      "confidence": 0,
+      "repetitions": 0,
+      "lastReviewed": null,
+      "nextReview": null,
+      "notes": ""
+    },
+    {
+      "id": 7,
+      "agent": "szz-sui-ai-ml",
+      "status": "todo",
+      "confidence": 0,
+      "repetitions": 0,
+      "lastReviewed": null,
+      "nextReview": null,
+      "notes": ""
+    },
+    {
+      "id": 8,
+      "agent": "szz-sui-ai-ml",
+      "status": "todo",
+      "confidence": 0,
+      "repetitions": 0,
+      "lastReviewed": null,
+      "nextReview": null,
+      "notes": ""
+    },
+    {
+      "id": 9,
+      "agent": "szz-sui-ai-ml",
+      "status": "todo",
+      "confidence": 0,
+      "repetitions": 0,
+      "lastReviewed": null,
+      "nextReview": null,
+      "notes": ""
+    },
+    {
+      "id": 10,
+      "agent": "szz-sui-ai-ml",
+      "status": "todo",
+      "confidence": 0,
+      "repetitions": 0,
+      "lastReviewed": null,
+      "nextReview": null,
+      "notes": ""
+    },
+    {
+      "id": 11,
+      "agent": "szz-upa-data-systems",
+      "status": "todo",
+      "confidence": 0,
+      "repetitions": 0,
+      "lastReviewed": null,
+      "nextReview": null,
+      "notes": ""
+    },
+    {
+      "id": 12,
+      "agent": "szz-upa-data-systems",
+      "status": "todo",
+      "confidence": 0,
+      "repetitions": 0,
+      "lastReviewed": null,
+      "nextReview": null,
+      "notes": ""
+    },
+    {
+      "id": 13,
+      "agent": "szz-upa-data-systems",
+      "status": "todo",
+      "confidence": 0,
+      "repetitions": 0,
+      "lastReviewed": null,
+      "nextReview": null,
+      "notes": ""
+    },
+    {
+      "id": 14,
+      "agent": "szz-upa-data-systems",
+      "status": "todo",
+      "confidence": 0,
+      "repetitions": 0,
+      "lastReviewed": null,
+      "nextReview": null,
+      "notes": ""
+    },
+    {
+      "id": 15,
+      "agent": "szz-upa-data-systems",
+      "status": "todo",
+      "confidence": 0,
+      "repetitions": 0,
+      "lastReviewed": null,
+      "nextReview": null,
+      "notes": ""
+    },
+    {
+      "id": 16,
+      "agent": "szz-flp-functional-logic",
+      "status": "todo",
+      "confidence": 0,
+      "repetitions": 0,
+      "lastReviewed": null,
+      "nextReview": null,
+      "notes": ""
+    },
+    {
+      "id": 17,
+      "agent": "szz-flp-functional-logic",
+      "status": "todo",
+      "confidence": 0,
+      "repetitions": 0,
+      "lastReviewed": null,
+      "nextReview": null,
+      "notes": ""
+    },
+    {
+      "id": 18,
+      "agent": "szz-flp-functional-logic",
+      "status": "todo",
+      "confidence": 0,
+      "repetitions": 0,
+      "lastReviewed": null,
+      "nextReview": null,
+      "notes": ""
+    },
+    {
+      "id": 19,
+      "agent": "szz-flp-functional-logic",
+      "status": "todo",
+      "confidence": 0,
+      "repetitions": 0,
+      "lastReviewed": null,
+      "nextReview": null,
+      "notes": ""
+    },
+    {
+      "id": 20,
+      "agent": "szz-flp-functional-logic",
+      "status": "todo",
+      "confidence": 0,
+      "repetitions": 0,
+      "lastReviewed": null,
+      "nextReview": null,
+      "notes": ""
+    },
+    {
+      "id": 21,
+      "agent": "szz-prl-parallel-distributed",
+      "status": "todo",
+      "confidence": 0,
+      "repetitions": 0,
+      "lastReviewed": null,
+      "nextReview": null,
+      "notes": ""
+    },
+    {
+      "id": 22,
+      "agent": "szz-prl-parallel-distributed",
+      "status": "todo",
+      "confidence": 0,
+      "repetitions": 0,
+      "lastReviewed": null,
+      "nextReview": null,
+      "notes": ""
+    },
+    {
+      "id": 23,
+      "agent": "szz-prl-parallel-distributed",
+      "status": "todo",
+      "confidence": 0,
+      "repetitions": 0,
+      "lastReviewed": null,
+      "nextReview": null,
+      "notes": ""
+    },
+    {
+      "id": 24,
+      "agent": "szz-prl-parallel-distributed",
+      "status": "todo",
+      "confidence": 0,
+      "repetitions": 0,
+      "lastReviewed": null,
+      "nextReview": null,
+      "notes": ""
+    },
+    {
+      "id": 25,
+      "agent": "szz-prl-parallel-distributed",
+      "status": "todo",
+      "confidence": 0,
+      "repetitions": 0,
+      "lastReviewed": null,
+      "nextReview": null,
+      "notes": ""
+    },
+    {
+      "id": 26,
+      "agent": "szz-tin-theoretical-cs",
+      "status": "todo",
+      "confidence": 0,
+      "repetitions": 0,
+      "lastReviewed": null,
+      "nextReview": null,
+      "notes": ""
+    },
+    {
+      "id": 27,
+      "agent": "szz-tin-theoretical-cs",
+      "status": "todo",
+      "confidence": 0,
+      "repetitions": 0,
+      "lastReviewed": null,
+      "nextReview": null,
+      "notes": ""
+    },
+    {
+      "id": 28,
+      "agent": "szz-tin-theoretical-cs",
+      "status": "todo",
+      "confidence": 0,
+      "repetitions": 0,
+      "lastReviewed": null,
+      "nextReview": null,
+      "notes": ""
+    },
+    {
+      "id": 29,
+      "agent": "szz-tin-theoretical-cs",
+      "status": "todo",
+      "confidence": 0,
+      "repetitions": 0,
+      "lastReviewed": null,
+      "nextReview": null,
+      "notes": ""
+    },
+    {
+      "id": 30,
+      "agent": "szz-tin-theoretical-cs",
+      "status": "todo",
+      "confidence": 0,
+      "repetitions": 0,
+      "lastReviewed": null,
+      "nextReview": null,
+      "notes": ""
+    },
+    {
+      "id": 31,
+      "agent": "szz-tin-theoretical-cs",
+      "status": "todo",
+      "confidence": 0,
+      "repetitions": 0,
+      "lastReviewed": null,
+      "nextReview": null,
+      "notes": ""
+    },
+    {
+      "id": 32,
+      "agent": "szz-msp-statistics-stochastic",
+      "status": "todo",
+      "confidence": 0,
+      "repetitions": 0,
+      "lastReviewed": null,
+      "nextReview": null,
+      "notes": ""
+    },
+    {
+      "id": 33,
+      "agent": "szz-msp-statistics-stochastic",
+      "status": "todo",
+      "confidence": 0,
+      "repetitions": 0,
+      "lastReviewed": null,
+      "nextReview": null,
+      "notes": ""
+    },
+    {
+      "id": 34,
+      "agent": "szz-msp-statistics-stochastic",
+      "status": "todo",
+      "confidence": 0,
+      "repetitions": 0,
+      "lastReviewed": null,
+      "nextReview": null,
+      "notes": ""
+    },
+    {
+      "id": 35,
+      "agent": "szz-msp-statistics-stochastic",
+      "status": "todo",
+      "confidence": 0,
+      "repetitions": 0,
+      "lastReviewed": null,
+      "nextReview": null,
+      "notes": ""
+    },
+    {
+      "id": 36,
+      "agent": "szz-msp-statistics-stochastic",
+      "status": "todo",
+      "confidence": 0,
+      "repetitions": 0,
+      "lastReviewed": null,
+      "nextReview": null,
+      "notes": ""
+    },
+    {
+      "id": 37,
+      "agent": "szz-msp-statistics-stochastic",
+      "status": "todo",
+      "confidence": 0,
+      "repetitions": 0,
+      "lastReviewed": null,
+      "nextReview": null,
+      "notes": ""
+    },
+    {
+      "id": 38,
+      "agent": "szz-snt-simulation",
+      "status": "todo",
+      "confidence": 0,
+      "repetitions": 0,
+      "lastReviewed": null,
+      "nextReview": null,
+      "notes": ""
+    },
+    {
+      "id": 39,
+      "agent": "szz-snt-simulation",
+      "status": "todo",
+      "confidence": 0,
+      "repetitions": 0,
+      "lastReviewed": null,
+      "nextReview": null,
+      "notes": ""
+    },
+    {
+      "id": 40,
+      "agent": "szz-the-game-theory",
+      "status": "todo",
+      "confidence": 0,
+      "repetitions": 0,
+      "lastReviewed": null,
+      "nextReview": null,
+      "notes": ""
+    },
+    {
+      "id": 41,
+      "agent": "szz-the-game-theory",
+      "status": "todo",
+      "confidence": 0,
+      "repetitions": 0,
+      "lastReviewed": null,
+      "nextReview": null,
+      "notes": ""
+    },
+    {
+      "id": 42,
+      "agent": "szz-the-game-theory",
+      "status": "todo",
+      "confidence": 0,
+      "repetitions": 0,
+      "lastReviewed": null,
+      "nextReview": null,
+      "notes": ""
+    },
+    {
+      "id": 43,
+      "agent": "szz-the-game-theory",
+      "status": "todo",
+      "confidence": 0,
+      "repetitions": 0,
+      "lastReviewed": null,
+      "nextReview": null,
+      "notes": ""
+    },
+    {
+      "id": 44,
+      "agent": "szz-zzn-data-mining",
+      "status": "todo",
+      "confidence": 0,
+      "repetitions": 0,
+      "lastReviewed": null,
+      "nextReview": null,
+      "notes": ""
+    },
+    {
+      "id": 45,
+      "agent": "szz-zzn-data-mining",
+      "status": "todo",
+      "confidence": 0,
+      "repetitions": 0,
+      "lastReviewed": null,
+      "nextReview": null,
+      "notes": ""
+    },
+    {
+      "id": 46,
+      "agent": "szz-zzn-data-mining",
+      "status": "todo",
+      "confidence": 0,
+      "repetitions": 0,
+      "lastReviewed": null,
+      "nextReview": null,
+      "notes": ""
+    },
+    {
+      "id": 47,
+      "agent": "szz-ags-multiagent-systems",
+      "status": "todo",
+      "confidence": 0,
+      "repetitions": 0,
+      "lastReviewed": null,
+      "nextReview": null,
+      "notes": ""
+    },
+    {
+      "id": 48,
+      "agent": "szz-ags-multiagent-systems",
+      "status": "todo",
+      "confidence": 0,
+      "repetitions": 0,
+      "lastReviewed": null,
+      "nextReview": null,
+      "notes": ""
+    },
+    {
+      "id": 49,
+      "agent": "szz-ags-multiagent-systems",
+      "status": "todo",
+      "confidence": 0,
+      "repetitions": 0,
+      "lastReviewed": null,
+      "nextReview": null,
+      "notes": ""
+    },
+    {
+      "id": 50,
+      "agent": "szz-ags-multiagent-systems",
+      "status": "todo",
+      "confidence": 0,
+      "repetitions": 0,
+      "lastReviewed": null,
+      "nextReview": null,
+      "notes": ""
+    },
+    {
+      "id": 51,
+      "agent": "szz-ags-multiagent-systems",
+      "status": "todo",
+      "confidence": 0,
+      "repetitions": 0,
+      "lastReviewed": null,
+      "nextReview": null,
+      "notes": ""
+    },
+    {
+      "id": 52,
+      "agent": "szz-sfc-soft-computing",
+      "status": "todo",
+      "confidence": 0,
+      "repetitions": 0,
+      "lastReviewed": null,
+      "nextReview": null,
+      "notes": ""
+    },
+    {
+      "id": 53,
+      "agent": "szz-sfc-soft-computing",
+      "status": "todo",
+      "confidence": 0,
+      "repetitions": 0,
+      "lastReviewed": null,
+      "nextReview": null,
+      "notes": ""
+    },
+    {
+      "id": 54,
+      "agent": "szz-sfc-soft-computing",
+      "status": "todo",
+      "confidence": 0,
+      "repetitions": 0,
+      "lastReviewed": null,
+      "nextReview": null,
+      "notes": ""
+    },
+    {
+      "id": 55,
+      "agent": "szz-sfc-soft-computing",
+      "status": "todo",
+      "confidence": 0,
+      "repetitions": 0,
+      "lastReviewed": null,
+      "nextReview": null,
+      "notes": ""
+    },
+    {
+      "id": 56,
+      "agent": "szz-sfc-soft-computing",
+      "status": "todo",
+      "confidence": 0,
+      "repetitions": 0,
+      "lastReviewed": null,
+      "nextReview": null,
+      "notes": ""
+    },
+    {
+      "id": 57,
+      "agent": "szz-sfc-soft-computing",
+      "status": "todo",
+      "confidence": 0,
+      "repetitions": 0,
+      "lastReviewed": null,
+      "nextReview": null,
+      "notes": ""
+    },
+    {
+      "id": 58,
+      "agent": "szz-sui-ai-ml",
+      "status": "todo",
+      "confidence": 0,
+      "repetitions": 0,
+      "lastReviewed": null,
+      "nextReview": null,
+      "notes": ""
+    },
+    {
+      "id": 59,
+      "agent": "szz-sin-control-iot",
+      "status": "todo",
+      "confidence": 0,
+      "repetitions": 0,
+      "lastReviewed": null,
+      "nextReview": null,
+      "notes": ""
+    },
+    {
+      "id": 60,
+      "agent": "szz-sin-control-iot",
+      "status": "todo",
+      "confidence": 0,
+      "repetitions": 0,
+      "lastReviewed": null,
+      "nextReview": null,
+      "notes": ""
+    },
+    {
+      "id": 61,
+      "agent": "szz-sin-control-iot",
+      "status": "todo",
+      "confidence": 0,
+      "repetitions": 0,
+      "lastReviewed": null,
+      "nextReview": null,
+      "notes": ""
+    },
+    {
+      "id": 62,
+      "agent": "szz-zzn-data-mining",
+      "status": "todo",
+      "confidence": 0,
+      "repetitions": 0,
+      "lastReviewed": null,
+      "nextReview": null,
+      "notes": ""
+    }
+  ]
+}

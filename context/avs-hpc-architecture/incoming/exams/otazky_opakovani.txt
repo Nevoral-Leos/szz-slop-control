@@ -1,0 +1,22 @@
+Pre minimum enjoyerov  
+
+Prehľad výskytu otázok podľa počtu:
+6x ( 3x Koherence pamětí cache + 3x s adresářem )
+5x Scoreboard https://www.youtube.com/live/-b-13pPlSPA?si=GdR26WD6NjBuMOAf od 40:48-1:00:20
+4x Vektorizace - podmínky vektorizace, kod
+4x Tomasulo od https://www.youtube.com/live/-b-13pPlSPA?si=b-wiyo-CEdI9gf-9&t=4825 od 1:20:25-1:37:00
+4x OMP Paralelizácia
+3x Predikcia skokov
+3x Skalárny procesor Zřetězená linka, Řetězené zpracování instrukcí https://www.youtube.com/live/FkTGRlTu2Jc?si=cM9G5Nen5wjFUHeV&t=4302, stana 186 https://shorturl.at/boLT6
+2x Load/Store jednotka - 3 stupne, fowarding vs bypassing, store a load buffer https://www.youtube.com/live/OOSsA3yQQrM?si=53j-VgtqVSUXVpUW&t=2505 od 41:45-1:01:42
+2x Aký je rozdiel medzi jemným, hrubým a simultánnym multithreadingom. Čo využíva Intel HyperThreading
+2x GPU vs CPU
+2x VLIW, softwarove zretazenie
+2x GPU kernel Kod histogramu
+1x Zdruzeny pristup do pamati
+1x Jak se řeší prostoje (bublinky) na GPU
+1x Dynamic voltage scaling
+1x OpenMP Přepsat kód s for cyklem na tasky (inspirujte se Fibonacciho posloupností)
+1x Co se dá použít pro přejmenování registrů v HW - dvě věci (mimo rezervační stanice), uvést která z těchto dvou možností se využívá a proč (jedna je efektivnější)
+1x CUDA
+1x Memory coalesing

@@ -1,0 +1,91 @@
+Vysvětlete < Ukažte < Definujte < Definujte formálně < Dokažte 
+
+Otázky:
+8 Definujte formálně: Nekooperativní hry s nulovým součtem (v normální formě)
+6 Definujte: Stackelbergův model duopolu (oligopolu), odvození ekvilibria
+6 Definujte formálně: Imputace a jádro hry
+5 Vysvětlete: Princip strategické manipulace při volebním mechanismu Borda count (s 3 alternativami)
+5 Definujte: Strategickou rozhodovací situaci jednoho hráče, podmínky racionálního rozhodování
+5 Definujte: Nash Bargaining problem, 4 axiomy, Nashovo vyjednávací řešení
+5 Definujte formálně: Smíšené strategie ve hře (nekooperativní s nulovým součtem?) a smíšené Nashovo ekvilibrium
+4 Definujte formálně: (Nashovo) Ekvilibrium v ryzích strategiích
+4 Definujte formálně: Kooperativní hru N hráčů s přenositelným užitkem, jádro hry, význam jádra hry, výpočet
+4 Definujte formálně: Arrowův paradox (teorém) a ukažte princip jeho důkazu
+4 Definujte: Condorcetův paradox
+3 Vysvětlete: Princip iterativní eliminace striktně dominantních strategií
+3 Definujte: Význam Shapleyho hodnoty, ukažte proč je vektor imputací
+3 Definujte formálně: Vyjednávací problém (bargaining problem)
+3 Definujte formálně: Nekooperativní hry s nenulovým součtem, Nashovo ekvilibrium
+3 Definujte formálně: Maximální množinu, neprázdnost maximální množiny
+3 Definujte: Cournotův a Bertrandův duopol
+2 Definujte: Sedlový bod v nekooperativní hře
+2 Definujte: Revenue Equivalence Principle
+2 Definujte formálně: Relace striktní a slabé dominance nad strategiemi
+2 Definujte formálně: Problém veřejné volby, preference hráčů a funkci společenského blahobytu (social welfare function)
+2 Definujte formálně: Princip evolučních her
+2 Definujte formálně: Pareto dominanci nad ekvilibrii a Pareto efektivní ekvilibrium a pareto optimální profil
+2 Definujte formálně: Korelované ekvilibrium v nekooperativních hrách
+2 Definujte formálně: Evolučně stabilní strategii
+1 Vysvětlete: Význam Nashova ekvilibria
+1 Vysvětlete: Strategie v evolučních hrách, hru Hawks and Doves, vývoj v takové hře
+1 Vysvětlete: Strategické chování hráčů v této situaci
+1 Vysvětlete: Co je Teorie her
+1 Ukažte: Ekvilibrium v modelu Stackelbergova modelu duopolu, očekávanou cenu komodity, zisk hráčů a dodané množství komodity na trh
+1 Definujte: Výplatní vektor
+1 Definujte: Problém Game of chicken
+1 Definujte: Preferenční relace na množině a na jakých množinách preferencí je definována 
+1 Definujte: Potřebné vlastnosti preferenční relace, aby bylo možné určit optimální volbu jedince
+1 Definujte: Informační množina
+1 Definujte: Hru v rozšířené formě
+1 Definujte: Hráčův ohodnocovací faktor v opakované hře
+1 Definujte formálně: Racionalitu hráče
+1 Definujte formálně: Podmínku nediktátorství na Social welfare function	
+1 Definujte formálně: Kooperativní hry definované charakteristickou funkcí
+1 Definujte: Ekvilibrium pomocí best-response
+1 Definujte: Common knowledge, kompletní informace ve hře a dokonalá/nedokonalá informace ve hře a ukažte na příkladech
+
+Příklady:
+Best-response:
+3 Definujte formálně BR, never best-response
+2 Ukažte vztah mezi Best-response, Never best-response, striktně dominantní a striktně dominovanou strategií
+1 Ukažte, kolik bude ve hře Nashových ekvilibrií, když každý hráč má striktně dominantní strategii (a kolik jich můžou mít)
+
+Opakované hry:
+5 Definujte: Folk theorem pro opakované hry (hlavně opakované vězňovo dilema) 
+3 Definujte: Opakovanou hru (hlavně opakované vězňovo dilema)
+3 Ukažte: Princip důkazu Folk theorem
+1 Ukažte: Za jakých okolností bude chování hráčů kooperativní
+
+Ultimatum game (game of chicken):
+2 Ukažte: Nashovo ekvilibrium
+2 Ukažte: Srovnání s hráči citlivými k riziku, vyhledávající riziko
+
+Nekooperativní hra 2 hráčů:
+10 Ukažte: Výpočet ryzího Nashova ekvilibria a korelovaného ekvilibria a smíšeného ekvilibria a zisků
+
+Kooperativní hra:
+7 Ukažte: Výpočet prostoru imputací ve hře a v jádru hry, ukázat, že je super-aditivní (?)
+6 Ukažte: Výpočet Shapleyho hodnoty
+
+Nash bargaining:
+2 Ukažte: Jakých užitků mohou hráči dosáhnout
+1 Ukažte: Na jakém rozdělení se hráči mohou dohodnout (v daném příkladě)
+
+Battle of Sexes:
+5 Ukažte: Výpočet všech (ryzích, smíšených) Nashových ekvilibrií
+2 Ukažte: Výpočet množiny korelovaných ekvilibrií
+1 Ukažte: Nekooperativní ekvilibria
+1 Ukažte: Ekvilibrium v případě sekvenční hry
+1 Definujte: Problém koordinační hry a vysvětlete strategické chování hráčů v této situaci
+
+Aukce o něco neznámé hodnoty s oceněním x_1. Neutrální k riziku:
+5 Definujte formálně: Chování v případě vickreyovské aukce a theorém, který se týká racionálního chování hráče a DOKAŽTE ho
+4 Definujte: Chování v případě tajné aukce, vítězem nejvyšší nabídka, první nabídnutá cena, nebo první a druhá cena
+3 Definujte: All-pay aukce a racionální počet hráčů
+3 Definujte: Anglické aukce s N hráči
+3 Definujte: Holandské aukce s N hráči
+2 Definujte strategickou ekvivalenci mezi aukcemi
+1 Definujte: Standardní aukci a Revenue equivalence principle
+
+Evoluční strategie:
+1 Ukažte: Vypočtěte, jestli je nějaká strategie evolučně stabilní

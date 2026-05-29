@@ -1,0 +1,6 @@
+Předtermín 2023/24
+1) tomasulo
+a) 4 instrukce označit v nich nepravé konflikty
+b) doplnit načtení instrukcí do tabulek (ale neprovádět instrukce)
+c) napsat pořadí kdy se provedou instrukce (pokud máme doszatek FJ)
+d) co se stane až se daná instrukce dopočítá na FJ (kam se uloží hodnota a proč)

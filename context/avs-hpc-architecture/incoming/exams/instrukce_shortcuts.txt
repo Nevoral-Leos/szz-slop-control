@@ -1,0 +1,7 @@
+Kedy sa aká inštrukcia dokončí
+
+Aritmeticko-logické inštrukcie - výsledok je známy a dá sa použiť v ďalšej inštrukcií po EX (bez bypassu až na začiatku WB)
+Skokové - vypočítajú podmienku a adresu skoku v EX a prepíšu PC v MA; dá sa optimalizovať aby sa vypočítalo a prepísal PC v ID; v superskalári sa špekulatívne vykonajú/nevykonajú skoky hneď v IF
+Store - potrebuje hodnotu pred MA
+Load - hodnota dostupná po MA (bez bypassu až na začiatku WB) 
+

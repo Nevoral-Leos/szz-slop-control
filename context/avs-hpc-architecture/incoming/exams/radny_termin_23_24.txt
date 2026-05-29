@@ -1,0 +1,6 @@
+Řádný termín 2023/24:
+1. Tomasulo - doplňování tabulek, provést instrukce, jaké má problémy a jak to řeší Intel?
+2. Dynamic Voltage Scaling + Dynamic Frequency Scaling + GFLOPS výpočet
+3. Koherence vs konzistence - porovnání adresář vs naslouchání + single vs master + direktivy OpenMP které dodržují koherenci
+4. Vektorizace - jak funguje + OpenMP kód + co bylo špatně v kódu
+5. Paralelizace - OpenMP + vědět declare simd + přepsat kód aby byl efektivní a paralelní

@@ -1,0 +1,1619 @@
+{
+  "sourceDocument": "SZZ – NISY.html",
+  "imageDirectory": "images/ folders beside each active student-materials Markdown file",
+  "totalImages": 123,
+  "httpImages": 121,
+  "inlineDataImages": 2,
+  "changedMarkdownFiles": 23,
+  "selectionNote": "Only images still referenced by active old HTML split Markdown files are kept; sections replaced by the more detailed PDF source no longer carry old images.",
+  "images": [
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg0p5Rj6M1B4lbG2iWDPvjemWq92auXgvQ9nFPU2ZsQjlVTp5MnyA5TEpqgcCrtU6ofYdSEY5qLGLueAlMFqEfLZ19l9CZeCEHNEmpmGbVrT2VeMNm_5TS51fIPeVRENC-268HiSxyK3hcIv27fz-sEnW7rwwXPTsDqwdQ=s800",
+      "path": "context/shared/incoming/student-materials/unmatched/images/image-266.png",
+      "bytes": 106323,
+      "sha256": "b692a02bdaea4ec8513eb3540fb0dca4b169b3dc6e10aab24cea69cac48932df",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/shared/incoming/student-materials/unmatched/old-17--sdl-algebry-s-jednou-a-dvema-binarnimi-operacemi.md"
+      ],
+      "previousPath": "context/shared/incoming/student-materials/images/image-266.png",
+      "paths": [
+        "context/shared/incoming/student-materials/unmatched/images/image-266.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg1ReWux9YN6r02z9NtYlXfaVctsPD53OZHGsOocS0gFAFHATgn5BvDCm4YV39tsCH6QGhaJagX_A4yDJgEA7Fp5kScQNWuNNntCZecCqalCZhHbvfO7S2SckNmvGASdQSao2BoYq_fV9MiXaulzUscCfghp6Wp9Psw5yg=s800",
+      "path": "context/shared/incoming/student-materials/unmatched/images/image-267.png",
+      "bytes": 105909,
+      "sha256": "fa688db544ad18b35fef0ad21e2c9319baeb68117e10cec319fa9dd45fbe2111",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/shared/incoming/student-materials/unmatched/old-17--sdl-algebry-s-jednou-a-dvema-binarnimi-operacemi.md"
+      ],
+      "previousPath": "context/shared/incoming/student-materials/images/image-267.png",
+      "paths": [
+        "context/shared/incoming/student-materials/unmatched/images/image-267.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg2l3aN-pqNKOgBg4656s00mQNol2WV6-AmQYFxGaqePV0f88EhEZTI5D-4LWZlDymE12xPiuferghQxmUYiX0p3JptkB37EsXAYmvFIptZfu6Y4m5hN9WhqcoRrJ9020h_v-SVTMfG6kBzkhE7deJnxcYq53Kyf8CYffg=s800",
+      "path": "context/shared/incoming/student-materials/unmatched/images/image-268.png",
+      "bytes": 26796,
+      "sha256": "bad5469a073110e2efa07edd03e11e4c66107e46e008fb393f7b0a717b140625",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/shared/incoming/student-materials/unmatched/old-17--sdl-algebry-s-jednou-a-dvema-binarnimi-operacemi.md"
+      ],
+      "previousPath": "context/shared/incoming/student-materials/images/image-268.png",
+      "paths": [
+        "context/shared/incoming/student-materials/unmatched/images/image-268.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg35FWtxy8l5vtmnqYw4PRQ7wce6zHNRKIiZPV0xH5Cp4hE5KjPSuxS-U3W-hQujE5CM_nEnxkSrZbFW1Vw-E4YDucrnSkIpdyguXW5YorSO8Q4Qy6MoZHiYxcSnmlXHLBMUj4FXNsPnPREJO5jOFAWXGdx1RYM7_Bkh_A=s800",
+      "path": "context/shared/incoming/student-materials/unmatched/images/image-269.png",
+      "bytes": 28591,
+      "sha256": "3d30c53bff8142604701c4b93786e7096e82a17e973ecbdd605b2e2c99d5c030",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/shared/incoming/student-materials/unmatched/old-17--sdl-algebry-s-jednou-a-dvema-binarnimi-operacemi.md"
+      ],
+      "previousPath": "context/shared/incoming/student-materials/images/image-269.png",
+      "paths": [
+        "context/shared/incoming/student-materials/unmatched/images/image-269.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg3VoQIJG8b3zTTsf_ewQGMFd0lccgCCvuEyZ9qYnXen9-UDPnDST6GzsEfM1wW6ht6ViosqlXc6ff-25h-dVvoAsUn9abrCeZ-8jTLcRaD_HY1f6ka0rP-5Woc8FJ-1wrxEwu9fVeYY_QcLC_avcXWtz28Aep4bwtM8ZQ=s800",
+      "path": "context/shared/incoming/student-materials/unmatched/images/image-270.png",
+      "bytes": 70483,
+      "sha256": "a6c6e7241c9c7fe6e6ec80fed7913ba0bd95b108eeefe3d3714b2f9f9bd0b39f",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/shared/incoming/student-materials/unmatched/old-17--sdl-algebry-s-jednou-a-dvema-binarnimi-operacemi.md"
+      ],
+      "previousPath": "context/shared/incoming/student-materials/images/image-270.png",
+      "paths": [
+        "context/shared/incoming/student-materials/unmatched/images/image-270.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg276-VBN9f3-aNLMhKFF12DtwacO3b-sUC_uVIync9-hxx4Y6g94tir5OA0NHeIMv9gz4lzky5ciYOqCfm2wdceS034ypnJccc-YFqlahk-mEXnh7sjSlBRltvST8K_YHrEKwajoW7hOq2vimx5aQ5PcbiPFHgMFt4=s800",
+      "path": "context/shared/incoming/student-materials/unmatched/images/image-271.png",
+      "bytes": 81812,
+      "sha256": "a4cce023de7bac4bb193adcb2fa1fc074125479b152d8890a93c77ba505dfac8",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/shared/incoming/student-materials/unmatched/old-17--sdl-algebry-s-jednou-a-dvema-binarnimi-operacemi.md"
+      ],
+      "previousPath": "context/shared/incoming/student-materials/images/image-271.png",
+      "paths": [
+        "context/shared/incoming/student-materials/unmatched/images/image-271.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg1kLaC7LyMcfHK8Fhs6XDVGiY7AphIhjsXcvQjGukBNCw0TRbsElC04AoDf_mReAfWva7qDpI-9G3-3mWniWVNXR6ya6PsToEZNJ9UG23dyfwxV7WSsKrormnZ2yR45oGNEaJGbz7B2F5W8VdWTm9nR-Q0U0ivQhPw=s800",
+      "path": "context/shared/incoming/student-materials/unmatched/images/image-272.png",
+      "bytes": 20019,
+      "sha256": "a55d877109b234aff8b34d5c4c82d18c2e21cabbf74994a61149e4bbc9e1152e",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/shared/incoming/student-materials/unmatched/old-17--sdl-algebry-s-jednou-a-dvema-binarnimi-operacemi.md"
+      ],
+      "previousPath": "context/shared/incoming/student-materials/images/image-272.png",
+      "paths": [
+        "context/shared/incoming/student-materials/unmatched/images/image-272.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg0DUlespFu3UCEXzB51_d460OQVXnHH7f3upB7jElxZcxeLBxED8hDIDkPUHRD0AugMp9LVOxRxYNm_dH3S1bTPUdNC3ENpacSOiH2E1QAR3bIBzRXLjQiLIDGr08nWz195tWRoPyIxqKSoZXap-bx2PcqNEWDkZfzjTQ=s800",
+      "path": "context/shared/incoming/student-materials/unmatched/images/image-273.png",
+      "bytes": 14978,
+      "sha256": "dbd4daf5e47d829a06d27c5b7b6cdf7fe99e9d9c89db78757d905c95f4ac4ecb",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/shared/incoming/student-materials/unmatched/old-17--sdl-algebry-s-jednou-a-dvema-binarnimi-operacemi.md"
+      ],
+      "previousPath": "context/shared/incoming/student-materials/images/image-273.png",
+      "paths": [
+        "context/shared/incoming/student-materials/unmatched/images/image-273.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg1nqrnVNaH5wVHpUYWkX3jHRql1yejEFyxsSvbppf7zJhK_Qe3-FoRLnPXOrylZpbRlbnDEstD4U1O5uxiZE-umyImyMxmk6OD3hwJiXvlpQyaU8Luoq1H9UV769wd7CyGZZ4cL87IkGvMW-azoxUf4z1nA6ai0lCE=s800",
+      "path": "context/shared/incoming/student-materials/unmatched/images/image-274.png",
+      "bytes": 33297,
+      "sha256": "8e402b9d6d165abc63fe5f07fb374d5331d449431afca312e6eca3cd26c2d173",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/shared/incoming/student-materials/unmatched/old-17--sdl-algebry-s-jednou-a-dvema-binarnimi-operacemi.md"
+      ],
+      "previousPath": "context/shared/incoming/student-materials/images/image-274.png",
+      "paths": [
+        "context/shared/incoming/student-materials/unmatched/images/image-274.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg1vJM7HBLhJ4Nvq6jmHKWM-0VNOpyQ19pq0ly6chfTqGw9VMjOWzzUnpQ5AQWVelHeyprcMtLQ6H3RsDhA0fe2C1AVTOfPk8dRlE3X9DFPyoZc05ZRf_cxiQSnyhsf8wUsjq3WwjVsh900Fei5PGt0SXRYpGFatNQZZMQ=s800",
+      "path": "context/snt-simulation/incoming/student-materials/images/old-45-image-001.png",
+      "bytes": 30488,
+      "sha256": "16d1acfe58c8c25173aa37aa0e9669da7d6532ddeaabacb1dde4fd29f7a11478",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/snt-simulation/incoming/student-materials/old-45--snt-modelovani-diskretnich-systemu-procesy-udalosti-celularni-automaty.md"
+      ],
+      "paths": [
+        "context/snt-simulation/incoming/student-materials/images/old-45-image-001.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg28lw4de7sn686ZURDpYdjVC1rcXzCGTDV-srLmenbXJsu9ReFSIECJeT4DqZsmiM72aSmnbIdgd8d3k3T5tVpRN8uGXLPtsBfurCTkfUnxw4QpE6P1GKFX7I6eaR1QlX19LZGI5TOkF3MVNjD0dEikxDWr8XavxR0=s800",
+      "path": "context/snt-simulation/incoming/student-materials/images/old-45-image-002.png",
+      "bytes": 21477,
+      "sha256": "a8be660bd834db44fa05336a385d580f0acec84274e2c7c65794208fc8d14459",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/snt-simulation/incoming/student-materials/old-45--snt-modelovani-diskretnich-systemu-procesy-udalosti-celularni-automaty.md"
+      ],
+      "paths": [
+        "context/snt-simulation/incoming/student-materials/images/old-45-image-002.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg3bB3zrx6IE34DK7ghPVvSjb17c_kW7gIlEJZLLFaGn8UIAC2HblgomtAIp79BV8lvKxsa0DNscj05kgmwHJAY7Cf1nbPh-FdLWdAq2zKzEX-E7Tl8kjtjdLpwBoz5Fts7X7Z9wYeCQSPOIz1CuPjZvaKknPYuDMlyC-g=s800",
+      "path": "context/snt-simulation/incoming/student-materials/images/old-45-image-003.png",
+      "bytes": 68383,
+      "sha256": "ef3ca22d6b1067dde54a7fd91c5b2162712e50318b5e0a01b0605bb7edc78a28",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/snt-simulation/incoming/student-materials/old-45--snt-modelovani-diskretnich-systemu-procesy-udalosti-celularni-automaty.md"
+      ],
+      "paths": [
+        "context/snt-simulation/incoming/student-materials/images/old-45-image-003.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg0-NvVJNihPOKo_Ewv0knx-g67TGZ43Q1DPkY3ku_NpvdlhMAvug_q4mk-LPcb0thbWEpgORAVgiBANT9rUNuip_QiG5VVvSkwX1OSXI1wc56oWpEJpHfpGdM_2RhU6JUMWtqrdfDkMjiNVpO-cAb3LkDDD6ZqqRfM=s800",
+      "path": "context/snt-simulation/incoming/student-materials/images/old-45-image-004.png",
+      "bytes": 94078,
+      "sha256": "2ec5af2747de018f4c8e0a58f2f864ea3b04531897cc452bfaa8ef75501c3d11",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/snt-simulation/incoming/student-materials/old-45--snt-modelovani-diskretnich-systemu-procesy-udalosti-celularni-automaty.md"
+      ],
+      "paths": [
+        "context/snt-simulation/incoming/student-materials/images/old-45-image-004.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg236vhUOZ5rEcwTKhKcmp2I_C3rNZ7ouFdajbbQj5eg2c8vqI_Mzjdosmbsdm-rwuejfpnl7Rjy6vKJn3BleI8lpcQWk6ysnNs_TfU1Sp_9BsvkZcqO7z3JS4oECWRpUETzxCZvfjvGUQcu6-BmiYlvOI7_hEmKTd0=s800",
+      "path": "context/snt-simulation/incoming/student-materials/images/old-45-image-005.png",
+      "bytes": 20306,
+      "sha256": "c958e660d2c2315c032dc6920cc7109d9b57599fcd67c718ced641b99c23c9c2",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/snt-simulation/incoming/student-materials/old-45--snt-modelovani-diskretnich-systemu-procesy-udalosti-celularni-automaty.md"
+      ],
+      "paths": [
+        "context/snt-simulation/incoming/student-materials/images/old-45-image-005.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg2_aansqPlZaCVj8FnUORuH2geBJRsmdUVxaoqktRy-HCoSKMBPk79AueXmNk0PcvjOMtiZuie5MCUFWvURtUeWp0PHGO-U9-7tEP3xKSAfrLz8w8DE9FRrN0KDnB0GXCfaqyjYZpg9uN5pmEqk6PoeuQsSuRkCKhxF4A=s800",
+      "path": "context/snt-simulation/incoming/student-materials/images/old-45-image-006.png",
+      "bytes": 98175,
+      "sha256": "55a9b7083d34aa414ecf14e50fb207eefcea0ea0569fd46911d6f1ad32cae7d3",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/snt-simulation/incoming/student-materials/old-45--snt-modelovani-diskretnich-systemu-procesy-udalosti-celularni-automaty.md"
+      ],
+      "paths": [
+        "context/snt-simulation/incoming/student-materials/images/old-45-image-006.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg3qwmNyMaqje1JGScCf0PJT0HUrXg6aNTjMOE133n62HtvSa9lt8sx0LTcW1QoDJ6Mp6pElHbo5GiFZ_mZd3UYtWtuQ-g6PxGmcQTq7n1krTNJQ_XaoVgHz-LD8IFA_MOVOCtEnQQTcYWAo3xbrLVWaVd5PZF_1RTo0rQ=s800",
+      "path": "context/snt-simulation/incoming/student-materials/images/old-46-image-001.png",
+      "bytes": 34167,
+      "sha256": "c4215d19d7aed733c1799f8316bff715c4f68fdf5e99567864dd1d05030b7aaf",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/snt-simulation/incoming/student-materials/old-46--snt-modelovani-spojitych-systemu-blokova-schemata-rovnice-numericke-metody-a-jej.md"
+      ],
+      "paths": [
+        "context/snt-simulation/incoming/student-materials/images/old-46-image-001.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg1uZmIsn1_ei1L2Srq189OgUBjSkndB__NGSR1FBConlbVcvbPWicqcbbGAT99iDYxgN11leUjRPdMEhimaXSP-UC7gjVSYDSBoZBxPqt3GyZ1o1br3r_e-0D1qp9r0WLoQ0q1sRYYUxXRME3u6_B12MAmEHDL4yN4=s800",
+      "path": "context/snt-simulation/incoming/student-materials/images/old-46-image-002.png",
+      "bytes": 18974,
+      "sha256": "7850c30bbab07d00587a334b8d1224e74e999679fb39423905640c401729f0c9",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/snt-simulation/incoming/student-materials/old-46--snt-modelovani-spojitych-systemu-blokova-schemata-rovnice-numericke-metody-a-jej.md"
+      ],
+      "paths": [
+        "context/snt-simulation/incoming/student-materials/images/old-46-image-002.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg2mwsVdfaP2rZS_XzfSTyehdXkPlXHh43d-vZpZcWIAUTnUIaF5EErxIcRSH8r0UbUYpRjjBB4nCJY82Nx_8eCZm4iuSYKzrRgjCetag-iX_8yxmnDN0WAQz5dn9WPm7Li8821DOYiw9_Iu_9VHO4HoPpV2fNNCTvPZRw=s800",
+      "path": "context/snt-simulation/incoming/student-materials/images/old-46-image-003.png",
+      "bytes": 30469,
+      "sha256": "588051a04c53becccb06ea66f7af96b67f4bca580b1bd02bf654d7c339a8d1ee",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/snt-simulation/incoming/student-materials/old-46--snt-modelovani-spojitych-systemu-blokova-schemata-rovnice-numericke-metody-a-jej.md"
+      ],
+      "paths": [
+        "context/snt-simulation/incoming/student-materials/images/old-46-image-003.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg1i8CGiyh4kNQG5XKTAvNAQ-emAh5H3b1evocksv7U-6QbHYEAKViw0ClGuyppy4jnDLERwUqjkq-t_7DWMwX0k_EsL6a2LmH8H8afY6dCcS7DjVwyZK1GaOqhLu43AVGtRndWFlAp3QxXMKD_jIKlJM9xhrxtEROBxWA=s800",
+      "path": "context/snt-simulation/incoming/student-materials/images/old-46-image-004.png",
+      "bytes": 8000,
+      "sha256": "3390eadd40a9556207d970a9078e8c4644f1dcff6f76ef7d670da377e24fd9e8",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/snt-simulation/incoming/student-materials/old-46--snt-modelovani-spojitych-systemu-blokova-schemata-rovnice-numericke-metody-a-jej.md"
+      ],
+      "paths": [
+        "context/snt-simulation/incoming/student-materials/images/old-46-image-004.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg0KmbEpa3xhp1mAUrc1x9Lk9sHhy4z1vanySkR27r3PDJl-eanRMPkrD2JorhAN6XfUwCIowP3qW6O585LD_yxxiFnF-ayf9i-QEbKlDJi_vxAxVJ8P88xHh8dSPL0pHBhtP2R2C87Z1EVR9-vU_meBpRzfNMT1JiUDyg=s800",
+      "path": "context/zzn-data-mining/incoming/student-materials/images/old-47-image-001.png",
+      "bytes": 80758,
+      "sha256": "771b050f61fe8161a61bc9d02ba96776c21f823148ec7dff443f34c720484f12",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/zzn-data-mining/incoming/student-materials/old-47--zzn-klasifikace-a-predikce-princip-a-faze-klasifikace-rozdil-mezi-klasifikaci-a.md"
+      ],
+      "paths": [
+        "context/zzn-data-mining/incoming/student-materials/images/old-47-image-001.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg0OVptnrXX26fXjwp0UyuzMOdVDYAHWzlrZj9fRWUbAlLeg-dwDuQi2oF90wjD6Z1XAxATQMFpwVVRpfDACVeEgDx8wppLfuvFNnv4dF7SPHLbzrXzWZAWIiFyuvyYi9B9AhC4d_ZF0mVWqAAT0pgMmZuW2r_OceNI=s800",
+      "path": "context/zzn-data-mining/incoming/student-materials/images/old-47-image-002.png",
+      "bytes": 46592,
+      "sha256": "fb2686ae725597a4636d095958a9726802d30b838904606c29a1f43035b7a582",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/zzn-data-mining/incoming/student-materials/old-47--zzn-klasifikace-a-predikce-princip-a-faze-klasifikace-rozdil-mezi-klasifikaci-a.md"
+      ],
+      "paths": [
+        "context/zzn-data-mining/incoming/student-materials/images/old-47-image-002.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg1kSvVsEQi6Ok3QxFfB-hHes6kI6wNCP_Wj7GZZYIgsl6jQUYpPqWZ8sDLrtn6xeZgqSRYmCXju6fVb6N4HdnwK5NvYRGgpackIhc933AnCHw2-JXKoZCIvQuE2ee9I1x8Xco-mBAOfCciK_WEhDKh5d7qj597Ac3k=s800",
+      "path": "context/zzn-data-mining/incoming/student-materials/images/old-47-image-003.png",
+      "bytes": 47382,
+      "sha256": "f3ce05068144303b3081dfb1df2369608c3d15ad331b4c3984cd2fabe681c91b",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/zzn-data-mining/incoming/student-materials/old-47--zzn-klasifikace-a-predikce-princip-a-faze-klasifikace-rozdil-mezi-klasifikaci-a.md"
+      ],
+      "paths": [
+        "context/zzn-data-mining/incoming/student-materials/images/old-47-image-003.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg2wEqLhZQvmoPof0H7RYUzw3ncIhibT1VXTEP46j86V6F6lNZw44ZNjf-hA8VLGB82XFZdGUHM8rLvCx0qMWua2bI9SKCjN-mSNbsr783uemExaJeztnl2cQCdb22bmS598cbY2PwGad5e7Q0A4ls8U5U65wuGDflhONA=s800",
+      "path": "context/zzn-data-mining/incoming/student-materials/images/old-47-image-004.png",
+      "bytes": 14220,
+      "sha256": "77a8e08db85e276bf354bdb3996dee1dc324f72ff4a059f6cc9b6db881c6249d",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/zzn-data-mining/incoming/student-materials/old-47--zzn-klasifikace-a-predikce-princip-a-faze-klasifikace-rozdil-mezi-klasifikaci-a.md"
+      ],
+      "paths": [
+        "context/zzn-data-mining/incoming/student-materials/images/old-47-image-004.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg2EPKaaieEh0PsGOqQzClGoemU3Y19hcExKHgksvUGYCJgrgu1aSXy8kYmw1dqjeRsP5VJ3X7pqPXtiQfWVzQuFDzRQ1UBUVbhyn_ZLz8aN8RAbosQaPN3K1DxcokuDV14843ALBPahCH7d0RMRLD2MkXcHES5GR3zeVA=s800",
+      "path": "context/zzn-data-mining/incoming/student-materials/images/old-47-image-005.png",
+      "bytes": 29610,
+      "sha256": "c43d37f5b87e9ecc35c04440d2972dcac0587d508200998669e700e37ef2253d",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/zzn-data-mining/incoming/student-materials/old-47--zzn-klasifikace-a-predikce-princip-a-faze-klasifikace-rozdil-mezi-klasifikaci-a.md"
+      ],
+      "paths": [
+        "context/zzn-data-mining/incoming/student-materials/images/old-47-image-005.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg27SoU5i0Lndb8sYWhNRRQcGFTax4u52NnRxqZh_gVZgajzgvXpASRLrCFC2k8nRcZawKG1qX2A-SQZy7WHL_vVm8QBtIctb0c8ym-QhrSravT-du2ePuVxvlGwYBQ7oZ_Qxi-muVt9a5uEjqzGdD9hLOSTtuUCeMZENg=s800",
+      "path": "context/zzn-data-mining/incoming/student-materials/images/old-47-image-006.png",
+      "bytes": 99775,
+      "sha256": "9de9ab4a30bd68bced158901c6fdd71a418515b25df33246c1f373afea9fb9ac",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/zzn-data-mining/incoming/student-materials/old-47--zzn-klasifikace-a-predikce-princip-a-faze-klasifikace-rozdil-mezi-klasifikaci-a.md"
+      ],
+      "paths": [
+        "context/zzn-data-mining/incoming/student-materials/images/old-47-image-006.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg0tvO4-aFFV-2BFci7ztIvuungzy46KgKVHNcpSFWnjnjCpFG_1EYOgjd6kbVVwW-y4J9VYN6UqZ50k5BX7dwsVRKhLLYNqiRCFcNHNg7eVGH6PV1vthqbZyt6T8PRWS7s2qHMLYVegaYzn2z29-HJI2gOrfZRdU6I=s800",
+      "path": "context/zzn-data-mining/incoming/student-materials/images/old-47-image-007.png",
+      "bytes": 68405,
+      "sha256": "6a6ba0a20f7f24d5df43532891278fb5ec37adc23ffdcb37ddadc8a9b49dbd59",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/zzn-data-mining/incoming/student-materials/old-47--zzn-klasifikace-a-predikce-princip-a-faze-klasifikace-rozdil-mezi-klasifikaci-a.md"
+      ],
+      "paths": [
+        "context/zzn-data-mining/incoming/student-materials/images/old-47-image-007.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg3_ZVuz_J3Fnmw70ngKEL5RAF0adte2yzoQXo1RaOgckoRgdovlFU8d5iRF8TdTbmv6VBAetCWwhaRNm2bsOKsn3PJqS7wp_vKIEvUStunZr-WB590yIa-wA8fPEQ1Lal0zhGl-nBrS5HBHbHtpIW2CmL8pRLUGwqE=s800",
+      "path": "context/zzn-data-mining/incoming/student-materials/images/old-47-image-008.png",
+      "bytes": 22813,
+      "sha256": "fdcda702b00a176ddb21d5444748a03c82dc0de763627a60a2dcd4bff639d01f",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/zzn-data-mining/incoming/student-materials/old-47--zzn-klasifikace-a-predikce-princip-a-faze-klasifikace-rozdil-mezi-klasifikaci-a.md"
+      ],
+      "paths": [
+        "context/zzn-data-mining/incoming/student-materials/images/old-47-image-008.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg20Y0V4uCD0tXeVf8o-Q5EwpBNhUdIEbkqlD-rbVcAJPKOaLqLlD3wEGO7Z8RadGgyac36XJSmFXvdQ3M0zQxgt4RxzBMQeft8kw59PVQaR_Al8PH-K26sUGtFytGYgcFfuoRLuP9wGTkq9zORfKRbcXn2kB6d3L18Ncw=s800",
+      "path": "context/zzn-data-mining/incoming/student-materials/images/old-47-image-009.png",
+      "bytes": 9805,
+      "sha256": "fedd14191d99ba90a02db1a249263562e97b29c43fd05daf9dc74f94d3c8218b",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/zzn-data-mining/incoming/student-materials/old-47--zzn-klasifikace-a-predikce-princip-a-faze-klasifikace-rozdil-mezi-klasifikaci-a.md"
+      ],
+      "paths": [
+        "context/zzn-data-mining/incoming/student-materials/images/old-47-image-009.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg0Umois4o8tsXYtSz4VCWKVlm4Do4-3J1_0MjL1xWaDweD0HkBZ3DBGBcyszs1SjZnPF3Diz-sMjJVMkMYJ9irO2StHPuQLF0wvYJtzbe3BDVPwrCXQPm2CaoIexZiivSsnZu-bSqoqcuj5YhTZrRz7GAfhsJeCWN7zHw=s800",
+      "path": "context/zzn-data-mining/incoming/student-materials/images/old-47-image-010.png",
+      "bytes": 26081,
+      "sha256": "7fde38e89a5e21ce3b7ffcf48e9fb91dc99814349cc8181ec8cc0b24f2c81562",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/zzn-data-mining/incoming/student-materials/old-47--zzn-klasifikace-a-predikce-princip-a-faze-klasifikace-rozdil-mezi-klasifikaci-a.md"
+      ],
+      "paths": [
+        "context/zzn-data-mining/incoming/student-materials/images/old-47-image-010.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg29BjXk9wzsXDBCugKmsATHzUXxZYCtFa9YBvTJ77vg3TvZBQPF_5L8yYiVZRpI4AjpQKqF7Fe_PAh82Q2r4x6rcL8k912_m8VmNA-alXpOl2RgwnuZ-t1aHsMpZnIFPmFBCQjSMcd6u-XK2G161xjj9iO2UK6n3d8aOw=s800",
+      "path": "context/zzn-data-mining/incoming/student-materials/images/old-47-image-011.png",
+      "bytes": 109301,
+      "sha256": "82e22dfb6430d014f735ee5e473be89626473ea50d8b2acb95dfcf1b76e6a2bd",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/zzn-data-mining/incoming/student-materials/old-47--zzn-klasifikace-a-predikce-princip-a-faze-klasifikace-rozdil-mezi-klasifikaci-a.md"
+      ],
+      "paths": [
+        "context/zzn-data-mining/incoming/student-materials/images/old-47-image-011.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg1iK2WrPkBuqwqJ9eRd_VlVhbD4pw_vyzhIvDi2GdgH7RlsQMoZOPPAvdWEtgdl2nVabbtPHaoK40Y4gjL3_nOGEhn92LCk7zcMdh0bouzF_dymwfqlRBQxeTjDC-N1CJ-bI2dgrHanJMPBdo73fo2ZgW8vDPj5nzpXWA=s800",
+      "path": "context/zzn-data-mining/incoming/student-materials/images/old-47-image-012.png",
+      "bytes": 59278,
+      "sha256": "3346fef227964503eff8eab3d2683068dc36b28892bc43b739e161e47f2f6bb1",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/zzn-data-mining/incoming/student-materials/old-47--zzn-klasifikace-a-predikce-princip-a-faze-klasifikace-rozdil-mezi-klasifikaci-a.md"
+      ],
+      "paths": [
+        "context/zzn-data-mining/incoming/student-materials/images/old-47-image-012.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg04evcYyj6Z-f-sBnYt6PoobaY5taQSyXoUwEem8XY1MK0bgA99wqb7RkAKs2p0_ZB5ZMB44R_zXRSvyqPOFxfjmLebcU5-4eDFoEXPA0wFH7-4bCcLuUXzoE5KQS3Dsn8GznTZXI03C54Cm6HaKNfqnxV22zbvV7a6_g=s800",
+      "path": "context/zzn-data-mining/incoming/student-materials/images/old-47-image-013.png",
+      "bytes": 126056,
+      "sha256": "af0567fc70f44f17c26cead97067a933feae625c0eac243ca273e384abafd42f",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/zzn-data-mining/incoming/student-materials/old-47--zzn-klasifikace-a-predikce-princip-a-faze-klasifikace-rozdil-mezi-klasifikaci-a.md"
+      ],
+      "paths": [
+        "context/zzn-data-mining/incoming/student-materials/images/old-47-image-013.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg0n2-EkuMX1eRevmlfRwjTRlF-YeyGSdM6FAkyCX49nP-QVoHX5OxPhZp4_zNz9aML2zjwx0uVEvkQF_SXARzvL5wPf0tZeZRnLWUEWBJYAJmwgWNXlAC2trm8Y1RJWjdtnV6XSsRioF3L-Oe9FTU_0mLbbFzdDmYrDNw=s800",
+      "path": "context/zzn-data-mining/incoming/student-materials/images/old-48-image-001.png",
+      "bytes": 271882,
+      "sha256": "2bd46e82773f0e1d491e267a928905a279e212d5a65f8e51b811274a399d3e57",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/zzn-data-mining/incoming/student-materials/old-48--zzn-shlukova-analyza-princip-shlukove-analyzy-vzdalenostni-funkce-princip-rozdel.md"
+      ],
+      "paths": [
+        "context/zzn-data-mining/incoming/student-materials/images/old-48-image-001.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg3rCTmW1fUyQkHcjP-KrcqU_47AvNXs3E86Iil21EMzjmDD_hc6AzY3WPLiJK__u8etbcGAm1z8i6BqJaRTB0oFP73g8D-4IifX3FM-Qt-o0PSCaSacknZr1IcY5RkKU1GmO4EetHJJ3GmSSrHtoeqWpBMEo4zH4WLjgg=s800",
+      "path": "context/zzn-data-mining/incoming/student-materials/images/old-48-image-002.png",
+      "bytes": 268476,
+      "sha256": "bf4042f55bab0d747150f28568119da47a0dd3a79675c2a3fb7bace7d5a2319d",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/zzn-data-mining/incoming/student-materials/old-48--zzn-shlukova-analyza-princip-shlukove-analyzy-vzdalenostni-funkce-princip-rozdel.md"
+      ],
+      "paths": [
+        "context/zzn-data-mining/incoming/student-materials/images/old-48-image-002.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg1T3sGHTHW2VgASD7q4_6EAadTxadp-JzjOo9w6lclnTlQbc_gE2cwwOyLegnhx4jiLtzEgg2lAqRjC_bxxUBffLAxi2aPnjGLWdGW3DCabTZYhy6-y4IVcoiPsJ2clQy2d01Hw4oRjunBO8UytV3SDdWEYCMpkVK5SGw=s800",
+      "path": "context/zzn-data-mining/incoming/student-materials/images/old-48-image-003.png",
+      "bytes": 263596,
+      "sha256": "8842c76be74ac9d374cae56eca4072a9001bd53261b3acaa8acbe34c4459eb3e",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/zzn-data-mining/incoming/student-materials/old-48--zzn-shlukova-analyza-princip-shlukove-analyzy-vzdalenostni-funkce-princip-rozdel.md"
+      ],
+      "paths": [
+        "context/zzn-data-mining/incoming/student-materials/images/old-48-image-003.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg1bF3TQybaw8TueF_s8h6bzHqlMFkmHwoVZtAckqPziscqxz4HpkrPqr5mJ6NlKAgAu5syD_0vNa8A66Tdycelz1oAI62_u_9Ad-bKOicbSs6zt3NdNcU_Akdqm6NZVzA4wij5A0X4dzl-LxT7ceuV2WKsj-laO_FM=s800",
+      "path": "context/zzn-data-mining/incoming/student-materials/images/old-48-image-004.png",
+      "bytes": 126596,
+      "sha256": "a141808e649f1efbd69f3c4a928708e4a6c39104aa9612328a806f35b2073d28",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/zzn-data-mining/incoming/student-materials/old-48--zzn-shlukova-analyza-princip-shlukove-analyzy-vzdalenostni-funkce-princip-rozdel.md"
+      ],
+      "paths": [
+        "context/zzn-data-mining/incoming/student-materials/images/old-48-image-004.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg0KItGIA-9B7Li4kDUnuRisHThwFTkGpoEZFUlkM8EkLA-BeJ1CdTsHSIRNvt1lv4valPQcfWRnB7huqH7Z84HzmsCwM_KNMAtPqDIffrKvqKz7oEUgpRbV9mXNwWMKJbjSLL9YzJkuYdgjZlrMj5n-aBqKBpKGvsjfQw=s800",
+      "path": "context/zzn-data-mining/incoming/student-materials/images/old-48-image-005.png",
+      "bytes": 62233,
+      "sha256": "862c9967775f2a7053a3263c021f8500a1e2e2b1b1b9f774972398399495827d",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/zzn-data-mining/incoming/student-materials/old-48--zzn-shlukova-analyza-princip-shlukove-analyzy-vzdalenostni-funkce-princip-rozdel.md"
+      ],
+      "paths": [
+        "context/zzn-data-mining/incoming/student-materials/images/old-48-image-005.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg2mxwZ-O4fvAhNylnAFA1AR-lsOjJcDvPfq7-pg9Sy9pLxNm4FwNbTplQeTB8RZW3-5Ylot0v_KqlC1MZg8085kRmMa28-poqsrcqAu91vLuUHsylTXcv12J1ihEB8RPJTSCJqM_jRctSUR8NR0cA9ooLKLe6LpGEPhhw=s800",
+      "path": "context/zzn-data-mining/incoming/student-materials/images/old-48-image-006.png",
+      "bytes": 126329,
+      "sha256": "2f9eb9f79e50297c9482ea1e52ee671355c0f88cfdd00335382cce1e0bbcc0be",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/zzn-data-mining/incoming/student-materials/old-48--zzn-shlukova-analyza-princip-shlukove-analyzy-vzdalenostni-funkce-princip-rozdel.md"
+      ],
+      "paths": [
+        "context/zzn-data-mining/incoming/student-materials/images/old-48-image-006.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg27sDmwShok81qTVYPudOCHP3bGleElvsYZJp5laTv638D9CxQ6Ok5QC0x9DGVDnjsGPJgBV43_H6qQKs-BjAbII9_DaWETnaJcBJaxwwYTinCXG4bZw567Q9VaLd0ATGV73FQ-a9a7wWcbdGj6YcKf5cDQgJXhFioo9w=s800",
+      "path": "context/ags-multiagent-systems/incoming/student-materials/images/old-50-image-001.png",
+      "bytes": 155258,
+      "sha256": "b8aaeb42fd7064bcc1f63028443762ed7371bbb8a234916f22168bec7304d174",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/ags-multiagent-systems/incoming/student-materials/old-50--ags-zaklady-argumentace-argumentacni-system-a-urcovani-pripustnych-argumentu.md"
+      ],
+      "paths": [
+        "context/ags-multiagent-systems/incoming/student-materials/images/old-50-image-001.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg3C5XEqmL7II7KHG1GNmq70cBTblc2F-G7h8FT4L78ocQsyJt61L5aQV2Of5K1TZh_4oqY90oV_hdf1hkvLjQcoDQFkXC5ZTGVyRSQVjAVhuLJADwnV9aMnK8My86ihrJeuCLp-wD0bnK9JD7sUG7HBZXWxMbcOPUsEGA=s800",
+      "path": "context/ags-multiagent-systems/incoming/student-materials/images/old-50-image-002.png",
+      "bytes": 127105,
+      "sha256": "c9d01e30b76c394b77ff741c8cc14cf518a47e7fc0344f867d3c68585818e45f",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/ags-multiagent-systems/incoming/student-materials/old-50--ags-zaklady-argumentace-argumentacni-system-a-urcovani-pripustnych-argumentu.md"
+      ],
+      "paths": [
+        "context/ags-multiagent-systems/incoming/student-materials/images/old-50-image-002.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg2KZDdE0ABIdLtcQWHF_MNSKXXZ9-1UfeBN5WPDRNazewWGr3Tq9U9ub7HID-dIv0ozQOO8UdCzcQ8S1n83_9RQNofPInwmkggOn-Cicahg3YEnlY4o5gFMDSVt6_qH_bTjzSbOOGyrEy5B0p8LElKmIGW7P5Y-X_Q=s800",
+      "path": "context/ags-multiagent-systems/incoming/student-materials/images/old-50-image-003.png",
+      "bytes": 231431,
+      "sha256": "15d2142ceb4f758876fdca648202380d367649a39ab688c658da3a4af8afc3a4",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/ags-multiagent-systems/incoming/student-materials/old-50--ags-zaklady-argumentace-argumentacni-system-a-urcovani-pripustnych-argumentu.md"
+      ],
+      "paths": [
+        "context/ags-multiagent-systems/incoming/student-materials/images/old-50-image-003.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg0A7SymsYFQ6JYZwq1yG5wOxNMobSt9Js-HECysHotEc7T8cBkjrpWOlXJ_220tv5jZQd1Ti3dHhwgC7P8dBbE1HFc57HLpLs0vhR1GaZVBVsgWAdV1LSoiZiG0Kb-8kxCv5FfI2T6l7h-52ex70NtMf-4yQyHvi0A4iA=s800",
+      "path": "context/ags-multiagent-systems/incoming/student-materials/images/old-50-image-004.png",
+      "bytes": 258809,
+      "sha256": "25b81084c9fb8b835d35cd36b3937a9161588e63d5ac4fdaa911f040c182b84f",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/ags-multiagent-systems/incoming/student-materials/old-50--ags-zaklady-argumentace-argumentacni-system-a-urcovani-pripustnych-argumentu.md"
+      ],
+      "paths": [
+        "context/ags-multiagent-systems/incoming/student-materials/images/old-50-image-004.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg32TtsJGkMPZSsG6fiSAmUErnkC61uWfcO3SfpE7olIsw-WF9hHKo-231QTKowQJw1RHgVt8lXcRWQKY9Fii8dv--cHHKu4at3cNpPxSMnx8uLNkrFad8WUqIO6RDgPeacqtC9xZE50hxCHy943tvtDdMazeH5iIFc0pw=s800",
+      "path": "context/ags-multiagent-systems/incoming/student-materials/images/old-50-image-005.png",
+      "bytes": 137296,
+      "sha256": "5669a4467a33586b4bad3c39226b851ee6ba538caf741bfb8eae35c25c1b2ab7",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/ags-multiagent-systems/incoming/student-materials/old-50--ags-zaklady-argumentace-argumentacni-system-a-urcovani-pripustnych-argumentu.md"
+      ],
+      "paths": [
+        "context/ags-multiagent-systems/incoming/student-materials/images/old-50-image-005.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg36Bsh1NrkKRDJeLAVwCYOL0AU1BocNElBQWp6rmMRjDKYoEzk6ajz8QcoJaKpaK8Ag-1j4nRb13MW8jDmFFyX5zMheMmY00Q2-DKzQSAPDMMcNEvb7V_cX4f-_b-Upe9LI2qpBam4L_1K80acv6oTB87T0wNdygiQ=s800",
+      "path": "context/ags-multiagent-systems/incoming/student-materials/images/old-50-image-006.png",
+      "bytes": 143670,
+      "sha256": "c90e3cad6b09ea67a4d3c9b860ddc938613e40fa5228aabbffb465e5d3002089",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/ags-multiagent-systems/incoming/student-materials/old-50--ags-zaklady-argumentace-argumentacni-system-a-urcovani-pripustnych-argumentu.md"
+      ],
+      "paths": [
+        "context/ags-multiagent-systems/incoming/student-materials/images/old-50-image-006.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg1Fo2_3_1A37ysVLShpZ1fquWWAXpzGacUP2oxZRevWSnjfyFL2aOvy_0pYSOkT2L7out9dJPGmmeY1a01xgfiUumENMHw043emonTqoENyke4nuJNjWKE1DHzppP1hzfurlYP0U7Vth9quL5oWTDm-VmQ4RfQbjOk=s800",
+      "path": "context/ags-multiagent-systems/incoming/student-materials/images/old-50-image-007.png",
+      "bytes": 214005,
+      "sha256": "de23c2c8512f5b31f8f5581155698a72060687c1008c33ee1a7ef03e03185139",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/ags-multiagent-systems/incoming/student-materials/old-50--ags-zaklady-argumentace-argumentacni-system-a-urcovani-pripustnych-argumentu.md"
+      ],
+      "paths": [
+        "context/ags-multiagent-systems/incoming/student-materials/images/old-50-image-007.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg1hT2277HQTLeW1Qfwvr9rGbJJ4oeg4bTorM7oPUu5PWuS3bAUlmXleeI08lb89RNhJOCfgFzEL-doLBtAqoxLdmcCqYa4w4aNs1iuvdvtXrhTEq1BUcBaPvz4ix8bN6Ka9Y-7W28_VRESYsFp6geIvkIv8Qss3L1oiaw=s800",
+      "path": "context/ags-multiagent-systems/incoming/student-materials/images/old-51-image-001.png",
+      "bytes": 80651,
+      "sha256": "7454dfc636d7ab4efb39e64f8850bc4974079e59414bf3f116a9ca0698369a24",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/ags-multiagent-systems/incoming/student-materials/old-51--ags-racionalni-umely-agent-reaktivni-agent-a-agent-rizeny-zamerem.md"
+      ],
+      "paths": [
+        "context/ags-multiagent-systems/incoming/student-materials/images/old-51-image-001.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg2IGKKyugbo2Nw1ayQOQtAnhVbd7XM6A54ENxUGZPIHs7REU27UK0_v3LTSQzsIF_hbz9lXeVo6XuFFoJjvnPqX3Ym359bt2mHMXAZJjuLmab-ruugRUOlQM5l3OYWpq1-VEwID7xgSn9vIvN-IXAqlB_u6X3Khqw8=s800",
+      "path": "context/ags-multiagent-systems/incoming/student-materials/images/old-51-image-002.png",
+      "bytes": 84880,
+      "sha256": "d33a0c86846cec880c4faf9939586e29ae383173d9adbf87e92e1f9f8afdcb1a",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/ags-multiagent-systems/incoming/student-materials/old-51--ags-racionalni-umely-agent-reaktivni-agent-a-agent-rizeny-zamerem.md"
+      ],
+      "paths": [
+        "context/ags-multiagent-systems/incoming/student-materials/images/old-51-image-002.png"
+      ]
+    },
+    {
+      "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAANcAAAAYCAYAAABpw2jUAAAABHNCSVQICAgIfAhkiAAAAAFzUkdCAK7OHOkAAAUqSURBVHic7dtprJxjFMDx371Xq9RVWkvF0lZbCaFFF1s0pZoWsZQQQiII1WhIfbBFLYklNESINY1ESEoVIbFTKkSDUopYIrFF6oO1X1S19eHM9E5v7sy8M/PMzL3y/pNJ5p37nvOcZz/nPM8lJycnJycnJycnJycnp7/Sjc2Fz4g2lL+kUPb0NpSdkna3YzmOFDY9M0D1p6K0f3ZuZcHTpWucHfEd5mR8f4Q2VDgjtdZluv43yDqwAJcPUP0pOQZP1yLQmaDQHfFmAj0wGx/j1Izvd+Mp/J6o/JTUWpeU7VikE1diUJ3ym7ELViWzqLX6UzIMb9UiUDq59sLN+BQrMS2jjiliEM0tyN4gVqRa6cT5uBoTC/ZUY4Ko8Ay8jcewUx1lp6aeuqRqx1Iuw1fYUKd8B2biJ9yFL3Bygza1Un9KpuATzBd2Xl9NoDi59sIyvI/DsRQnFP52TkFZXxQbZ38sF6v0jRhbh/FT8bMYDEvENlyNw8TutQEnYjccW0fZqam1LinbschZOADPN6BjDH7FGbgdD2BWBrnNsrnD9epPxT24NcN7HcKuw8ViPhc3oauSUHFyLcD9eAPjcYSYaNXYF/vgNXyD7wu/75BBtjdn4onC9+U4vcr7nTgea8SutQ7fCveq3dRal5TtSMSgj+IibNITjPf1uaOCnonCE3gYv+Cfgn2paLb+VIzBJLyMz7Aez2JjNcHuwsu/4j0xm4+TzSU5DQtLnvcRHTayBsNhT3yIbQvPg7Aa+1WQGSdilKKdHXhH7ADtpJ66pGrHUs7GQxpzLW/BeSXPi3F0A/parT8Vc/BgyfOFMiRhOrE7BgvX8Ajhp78uOrcah4k4ocgsPI61mUzu4RQ8IiY54eY9IWKpchyMFSV2ThZ1+KDGslNTT11StWMpS/AlTqpTvkN4BkUPZqjYkdc0YFMr9adksq2TGdNkTMIME7vWRGwnBu0iPf5kuZirS2yR54rV+Rh8jQNrNHyIWNn37vX7VFGhchnNRSIIHix2hddFnJGVsWJiHlLhe63UU5dU7dgXXerPFo4VrtrgwvMEYedIW+82ffGKyJY2S3+ROaKvBlX4XomrcF2VdzrxUcE+2AZ/FZ7nqxB3bYM/RWXuw3C8JHzgav7kaBGnjRar7iqx8nxWRa43x+Jd/Njr948L9kwQA7aUTvwrsjcr8AfuxXM1lp2aeuoyWpp27IuNKsdUlZiAF0QcREyEdSJLdk0G+U1N1p+KauN8jAhBirHgRnEeeRuuyCDfNLpESrrVcVCHGKArRUNkSYXn1E5f/dst2r3Rg/3txa77Je7Ws8Ol5FGRqGgKKQ6Ry9ElBvioJpZRjnHCzZ0pMnD1xh055SnXv7NxicYP9k/AD+J8aSgObVBfbw4SXtpAOMAuy1nam8GbJeKZgcq+Iis6Bk+K1fwokdk9so12FWlF/14rJkN/ZLyIp0eJJNKWGK6ZO1d/oFsc/C1rtyENME6ssDMxT2Qjh4gbHMPbaFerGC/yAv0xi0gsfi+KnfZSJSHI/3lybY+LcSf+brMtjfCq2LWWiQzYR+Kwfzg+b6NdrWCUyJ7e325DKvCK6J+lIkG45SioFZNrsPovjjbCXHEouV7cVBiobCvim9/Edaa3C79Pwh7a/x8BzerfbnGzZTF2lf2/C1pNsX+Kx1lrteggfKE4s1kttsxWcaitr/jc0MKyU3OQnrabp+e8ZZG4KdBOmtm/F9i6D09MrD8Vpf0zQ1wY2K595uTk5OTk5OTk5PQz/gMS/TChgOWCogAAAABJRU5ErkJggg==",
+      "path": "context/ags-multiagent-systems/incoming/student-materials/images/old-52-image-001.png",
+      "bytes": 1408,
+      "sha256": "f4c2fcd54511098d5d92830a3469cb2999e31b8e52e929f44051abb849c1550d",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/ags-multiagent-systems/incoming/student-materials/old-52--ags-programovani-bdi-agentu-v-systemech-agentspeak-l.md"
+      ],
+      "paths": [
+        "context/ags-multiagent-systems/incoming/student-materials/images/old-52-image-001.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg0q-DGRW6-DBm_-MY5GPyXVTTGMCjpBgFy-_kzUpv8aSyTmgcny2dGAMsk6IOx2G6ll1K02AlqbbHpZVKN0y6l_UAmc8dGUUU8NIub-Suiwy3Wel5lP_2MOC7U7uxXQtLaCgbd0kC3blMG7lskOkPlB-iumfQA3wg5Uiw=s800",
+      "path": "context/ags-multiagent-systems/incoming/student-materials/images/old-52-image-002.png",
+      "bytes": 105323,
+      "sha256": "9684c4bff574e7ee3ab51c46f172651cd8db9c8213e9bcd911ce455a5b4f22ad",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/ags-multiagent-systems/incoming/student-materials/old-52--ags-programovani-bdi-agentu-v-systemech-agentspeak-l.md"
+      ],
+      "paths": [
+        "context/ags-multiagent-systems/incoming/student-materials/images/old-52-image-002.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg00RyWeyKU9UTJg6SjxVC_kb56y8h3vf4uCMQJHklzvY-NW74QU94mINRp5smsmgY9P1zwtTiGlHBPHz5b8l5N1K4jjfA7OTQyrP_hk-hgAxiI7nC4OOnVhmJ2wvle0Ts6pWD0qUKDWujubWD1tDtq-yLMMtxR5IDM=s800",
+      "path": "context/ags-multiagent-systems/incoming/student-materials/images/old-52-image-003.png",
+      "bytes": 82289,
+      "sha256": "82dfa1c2170bfdb7edf6a1b96a21b5fa9e1e974c3d33ad3143e3a140d731bf87",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/ags-multiagent-systems/incoming/student-materials/old-52--ags-programovani-bdi-agentu-v-systemech-agentspeak-l.md"
+      ],
+      "paths": [
+        "context/ags-multiagent-systems/incoming/student-materials/images/old-52-image-003.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg2LflnOVK_PUErEI3W9VK16sBfVOJL1sqlYoDFgz4SV63ZiEf6iuSUSKmYXfuOTrmyf3ov3ZXcmWYidz9bgo5XVbwO0lEGE8yikvezS_A3xl1cn-YF5dH-x2tnnEOpm-tvoF4DfKFYS86wXyYUYoaQODxXHXRc8MFQ=s800",
+      "path": "context/ags-multiagent-systems/incoming/student-materials/images/old-53-image-001.png",
+      "bytes": 11058,
+      "sha256": "bc4da60e6cb2a7c64b7ca0e5924089994e54054deb8785432184275673a3da8d",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/ags-multiagent-systems/incoming/student-materials/old-53--ags-syntaxe-a-semantika-agentnich-komunikacnich-jazyku-kqml-a-acl.md"
+      ],
+      "paths": [
+        "context/ags-multiagent-systems/incoming/student-materials/images/old-53-image-001.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg16V_1H_ugBnwRjV1_8TNcL4gMUWoUHBI041gOrU6sBpryUB0RJYS_nbVNz65yEVbt6M4qWr6ICN1uVFI6iQkBTBzalJ_MJDWXWWG9mNu6K0wlhO6gF6xzlrKCxIPGFTL-JWeaFNbZ2UH6tpFv7LG8lTuH29mJZl0xiuw=s800",
+      "path": "context/ags-multiagent-systems/incoming/student-materials/images/old-53-image-002.png",
+      "bytes": 58615,
+      "sha256": "5843feb9fb1719f700b799492a5645c42f98fd174582cddc0f5fa786f6bf8369",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/ags-multiagent-systems/incoming/student-materials/old-53--ags-syntaxe-a-semantika-agentnich-komunikacnich-jazyku-kqml-a-acl.md"
+      ],
+      "paths": [
+        "context/ags-multiagent-systems/incoming/student-materials/images/old-53-image-002.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg0aq3HM7RHVGkXZZi9TEoXYkf-cXNYFqJk_Bm-_8OAfPQh5Tbj3SQDZK5RE9imfXXs8GrwwvINW4A_mtgEGwKdEHIGHdsZ13rG4IiYqehqNvSoV1m7op8_5GBaNxWrYV2v3y2SN-d5HxVgDYdhl0EknGQC7G33bWJr_uQ=s800",
+      "path": "context/ags-multiagent-systems/incoming/student-materials/images/old-53-image-003.png",
+      "bytes": 67648,
+      "sha256": "03e8e7a94d0f9d9902bab71b0b184636f0c43c721f0969d6db61a91edc4793ee",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/ags-multiagent-systems/incoming/student-materials/old-53--ags-syntaxe-a-semantika-agentnich-komunikacnich-jazyku-kqml-a-acl.md"
+      ],
+      "paths": [
+        "context/ags-multiagent-systems/incoming/student-materials/images/old-53-image-003.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg1SgDzl3jx9zRKVFf_sa7cCuOirEiGpNRwPq-ZNWqHfQroxzGYsVal1Kisqr1BFNR8si1PLepyTjnnuBNIy5t4p5_vnbFK9PDYtGGDojroduv7RqYAd1yXD5Z_4JGORHoOw8iq3kbcJWd7BfurT4dh4Y6JJVxNhaKM=s800",
+      "path": "context/ags-multiagent-systems/incoming/student-materials/images/old-53-image-004.png",
+      "bytes": 92643,
+      "sha256": "7896ff6c28bd84c1c17b803b9ae410d8947b109d9a83b9e32922ea6d05751d69",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/ags-multiagent-systems/incoming/student-materials/old-53--ags-syntaxe-a-semantika-agentnich-komunikacnich-jazyku-kqml-a-acl.md"
+      ],
+      "paths": [
+        "context/ags-multiagent-systems/incoming/student-materials/images/old-53-image-004.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg2TotakodkTz7q_MnfsjBoMp1Ha2EZUU9OA50SITQxkoYxj08IR9_HHE0bwOOVLCtnTS9E0tLWvSpSl-Q38nbxDr4tUDvnNTamH5HLEt5dtENzPBwCbyM7NJU9kB5XENvtHadiYi4TFqqMZR4q9-P-fC_Bw_wTXUAhTRg=s800",
+      "path": "context/ags-multiagent-systems/incoming/student-materials/images/old-54-image-001.png",
+      "bytes": 4147,
+      "sha256": "204f109c2112ed9e859176ebd7e4ce8ec716cf891978f511b9d632cbb49b6fb2",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/ags-multiagent-systems/incoming/student-materials/old-54--ags-abstraktni-agentni-architektura-fipa-jeji-struktura-a-funkcnost.md"
+      ],
+      "paths": [
+        "context/ags-multiagent-systems/incoming/student-materials/images/old-54-image-001.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg38m_DcL31QuZiip4BdotDYZQhNny7xEb3PK8gtFPolz4RVpulFbvV1_rV4oVD3TF1zoBZ0ukI72fFvTMMxTEW7CeEZnzx5Ls9HadP7I4rHCsfD_LH38dWjEschYgAGynxdfU-shV7m7CrNvUiGpABQSBNOqQnzXqJitA=s800",
+      "path": "context/ags-multiagent-systems/incoming/student-materials/images/old-54-image-002.png",
+      "bytes": 90387,
+      "sha256": "be1e1610300f7457c024c8fe96d2040c85515d0c7a5186b6f341c92687dc4fd0",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/ags-multiagent-systems/incoming/student-materials/old-54--ags-abstraktni-agentni-architektura-fipa-jeji-struktura-a-funkcnost.md"
+      ],
+      "paths": [
+        "context/ags-multiagent-systems/incoming/student-materials/images/old-54-image-002.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg17qeVOBW5vwqJRh4oZAvFcianoIdcmfVUTLsmNTJhA5NB4xaoCHZiFAeU2TtD8xgX1NSVQgB8UrQeMT0WWnj_55N-4AUhwwydEUOHTYitB1mw0K7cEnWOthL1DNV8I0pSA4rDK0i75JrI4G_obRJqxNViJb66o8e0hoA=s800",
+      "path": "context/sfc-soft-computing/incoming/student-materials/images/old-55-image-001.png",
+      "bytes": 38850,
+      "sha256": "6205fd8ff05bba5f1c31f8080c6f628ea6aa944ec1a9fcbde1e4ce06103be093",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/sfc-soft-computing/incoming/student-materials/old-55--sfc-neuronove-site-klasicke-dopredne-site-boltzmannuv-stroj-konvolucni-site-ucen.md"
+      ],
+      "paths": [
+        "context/sfc-soft-computing/incoming/student-materials/images/old-55-image-001.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg27dCCAVJ699VG_fi1iiDv4c2y_CGDq_4C1XtyZv6Zvw6F281pXwv808tg5U5r2Tqod6DriyFETpd68F1s5OsUOAwEWG_Lp4mQEnHQislDDnwxFMEp2Wwdv3_BR3fJRLcUXa3Go6kCfSMxPJ_Qb4DbXA73LWeqgktlNJw=s800",
+      "path": "context/sfc-soft-computing/incoming/student-materials/images/old-55-image-002.png",
+      "bytes": 26600,
+      "sha256": "6bf60c3ed41c87e603f5765cb96c9b48c516a51cfc409dcddc831f31e78f6888",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/sfc-soft-computing/incoming/student-materials/old-55--sfc-neuronove-site-klasicke-dopredne-site-boltzmannuv-stroj-konvolucni-site-ucen.md"
+      ],
+      "paths": [
+        "context/sfc-soft-computing/incoming/student-materials/images/old-55-image-002.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg2LP6Fjycg13uuXpV66tborWURQXJkie316CXuFZZYw5SRX0_3KH5KJBVpZ-5LzU8hyBaX8ZM8JxkeSl76I4_8n5tPcX8iGwe-0dzkCqcimPXxCgk_KDyecRzpENafEYg1MpGWozyA1R8ljFXni9t9ZqaiEWfdH1HRs-g=s800",
+      "path": "context/sfc-soft-computing/incoming/student-materials/images/old-55-image-003.png",
+      "bytes": 75863,
+      "sha256": "b81e5ac407f3dae9a88633a7b503c6fa9d2a75c9f1b2815432fc5e3096f655fb",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/sfc-soft-computing/incoming/student-materials/old-55--sfc-neuronove-site-klasicke-dopredne-site-boltzmannuv-stroj-konvolucni-site-ucen.md"
+      ],
+      "paths": [
+        "context/sfc-soft-computing/incoming/student-materials/images/old-55-image-003.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg1b2KoS8GgXuiQQjP0NX4kaofuU4V_CskbypNy-gvZ-aWeuDsMFv1bP-73ff5H9A0O_49nj0QitaT1jNOF0CDZ5gwGoiwyDqyBgzUNc8qZj9cSuAMyu_N4_4i0JhelNgRliS4KfMx_l2Y1zwwZz-YAJYM84mnv3q3WtQw=s800",
+      "path": "context/sfc-soft-computing/incoming/student-materials/images/old-55-image-004.png",
+      "bytes": 36493,
+      "sha256": "06384e82b248ec88c0fd1e5a4f3a455869b6562cae29799e8e138b35f19ddd7f",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/sfc-soft-computing/incoming/student-materials/old-55--sfc-neuronove-site-klasicke-dopredne-site-boltzmannuv-stroj-konvolucni-site-ucen.md"
+      ],
+      "paths": [
+        "context/sfc-soft-computing/incoming/student-materials/images/old-55-image-004.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg2q2z-Va-NoNlBJ7CSi7kFB9qxWCtFQXJPytBRA1jGUOR7Ups4Fo7itV1y2NQHmWBUSBGauIYbHYlt-PAUcR_9VLmvPMspXdZJzRGBo3Clkz0VdMXi5k0u7QGGSjFe5j3r_Pcwln9awzHBfGtGEI_wG_TXyDPyPl2kbdw=s800",
+      "path": "context/sfc-soft-computing/incoming/student-materials/images/old-55-image-005.png",
+      "bytes": 38022,
+      "sha256": "d030abb309e9822b858834e99b6bfcf23a9571c39667f20a184bbfd44728fa67",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/sfc-soft-computing/incoming/student-materials/old-55--sfc-neuronove-site-klasicke-dopredne-site-boltzmannuv-stroj-konvolucni-site-ucen.md"
+      ],
+      "paths": [
+        "context/sfc-soft-computing/incoming/student-materials/images/old-55-image-005.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg3_QTfYft1zjUHr1IdEiUQfIqxQSUbDzphn8qpFVCrOJ5nay6PADja6LSK-PGyFFvTExKdAqDk-ozE24UmmuQyQsSXY7Z4kPYRmYr9ZXA_R_NF7hOq4WFfnqjtO9ZWL5hGUpWELets-azgLE6WWOSBA5YzPxD62bZ9Btw=s800",
+      "path": "context/sfc-soft-computing/incoming/student-materials/images/old-56-image-001.png",
+      "bytes": 57580,
+      "sha256": "d544fa8cee441652a71326a7125f27c242c3e914df3c7610e7294831b6142206",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/sfc-soft-computing/incoming/student-materials/old-56--sfc-geneticky-algoritmus-princip-vyber-rodicu-krizeni-mutace.md"
+      ],
+      "paths": [
+        "context/sfc-soft-computing/incoming/student-materials/images/old-56-image-001.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg0dqFisqALDy4LYsOqdCWhuzLZN94w4pNiEno1qwpTpGaTpx1Ge1-DVEc96LClW0suoI5FAwtxUbEIGk3gim0IpmySiy5YpDFB2b7mo24MIS5LBmTlC-gDH4xyKCfHeqYh64wX65z-upa1Q9hqf7Q8XPTsgP4QebuYMBQ=s800",
+      "path": "context/sfc-soft-computing/incoming/student-materials/images/old-56-image-002.png",
+      "bytes": 7519,
+      "sha256": "d9d52ff70a41d70acf626e7b03ef3a8c12df18f3eec2d1c74fcd51ef822ab23f",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/sfc-soft-computing/incoming/student-materials/old-56--sfc-geneticky-algoritmus-princip-vyber-rodicu-krizeni-mutace.md"
+      ],
+      "paths": [
+        "context/sfc-soft-computing/incoming/student-materials/images/old-56-image-002.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg0YSwUE2sdUiHMKdvOsVdDuhj50d0YiACJTAUg8a6zkM9qGEZfFaEOZmdJVFBbK0HkBrMeLJNEbwxf3kbIfl2YSdCI6a5sByb-cp_B8lvOejFOa9cICU-cBuWHMIzzyBhPe3JJ1PJ8xb0X2jpPGdluhD-oA2HYtRX24Jw=s800",
+      "path": "context/sfc-soft-computing/incoming/student-materials/images/old-56-image-003.png",
+      "bytes": 6173,
+      "sha256": "2dea62eab740a567d2b5dd5ca3a2df379e62e4605c412eb4cd1fa25c6e7f960b",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/sfc-soft-computing/incoming/student-materials/old-56--sfc-geneticky-algoritmus-princip-vyber-rodicu-krizeni-mutace.md"
+      ],
+      "paths": [
+        "context/sfc-soft-computing/incoming/student-materials/images/old-56-image-003.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg3w7QxqfrCcZVOjl-6M-U598fiMGQrO5s7x8mnzeMJl7MGZZ6uSD8GJcRXs1fnbbW0dk7nTYgr0NAciQ1po9JQOVNpFMr6_eFI877M58rfzKES7YvCc8vzltwN4Ijws1O8PyfMigz9AKJJjJ_eJwkiUk9dd1HR1Nki_mQ=s800",
+      "path": "context/sfc-soft-computing/incoming/student-materials/images/old-56-image-004.png",
+      "bytes": 26907,
+      "sha256": "22c3e51c3c598e293aa2c6da3efc395120cea87f8c6e3c24f7d0bc2c92c6d2ea",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/sfc-soft-computing/incoming/student-materials/old-56--sfc-geneticky-algoritmus-princip-vyber-rodicu-krizeni-mutace.md"
+      ],
+      "paths": [
+        "context/sfc-soft-computing/incoming/student-materials/images/old-56-image-004.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg20LnfCIXwQKB2l0_Eke9dG7q6-lWEKuaEcJ3-h1OPONVoMFkLUE2VKmeuj_96elZPm_dNuWVG2hWLhsfUBQMUCtImtAm5Fs32R0Zmg07OtiQlbp_6zMiuxQHStJFnJFBc2Qanb6YQH-Mx1H3pPsON-IqjsRvGOlrH9Fw=s800",
+      "path": "context/sfc-soft-computing/incoming/student-materials/images/old-56-image-005.png",
+      "bytes": 32384,
+      "sha256": "82cb68f6702dd6119e12dd04f74e935560df8450db2cc9ab94a43363566c093a",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/sfc-soft-computing/incoming/student-materials/old-56--sfc-geneticky-algoritmus-princip-vyber-rodicu-krizeni-mutace.md"
+      ],
+      "paths": [
+        "context/sfc-soft-computing/incoming/student-materials/images/old-56-image-005.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg3L0dnzCg6CWfqTytaZng487iUl2EUfbkk-JyxSoEOthxvwBHCkZeJcd0CjMH_AJt3ttz4DAeMZfqRnT51Hj7xMX9glghlxoRQgQvUloiYLjBhXAsjmcDyR5ptQEt4Xe0y9lqCcxV99Or_2LOjqXvTUl6tB2RYjQFVwFQ=s800",
+      "path": "context/sfc-soft-computing/incoming/student-materials/images/old-56-image-006.png",
+      "bytes": 36018,
+      "sha256": "19ef230a1eb4a183200e7ee2395d4dac495c30a2f3eeb103f983e8e6fecebb8b",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/sfc-soft-computing/incoming/student-materials/old-56--sfc-geneticky-algoritmus-princip-vyber-rodicu-krizeni-mutace.md"
+      ],
+      "paths": [
+        "context/sfc-soft-computing/incoming/student-materials/images/old-56-image-006.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg3mzRMAW67jJ2l7jaKgVnc8cu1qytyuv0J_Gj5KFllezS_MAoh9yFNUqMkYuCDjPQ0bQgk4I_q-gxb4j5W7iNKCtS-yEsI4VYxmiW_GvbBAtBR7wz16juOZ0Ae3S1lZlA9Ktwg7mZpBf7fzE_SEQ-SO541CjAJ1Uog=s800",
+      "path": "context/sfc-soft-computing/incoming/student-materials/images/old-57-image-001.png",
+      "bytes": 75926,
+      "sha256": "e7907d56d25581148c74ca28f9d84d2ccd321e2d7acca6332e408970db8cda96",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/sfc-soft-computing/incoming/student-materials/old-57--sfc-optimalizacni-algoritmy-inspirovane-prirodou-zakladni-principy.md"
+      ],
+      "paths": [
+        "context/sfc-soft-computing/incoming/student-materials/images/old-57-image-001.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg1TzAr7kBiAGWhK_jMKDMVmTbKX2A23OHdTJL1ZL7Gl-tXcJwmklxmy-_kdBw2bIaq2Ur5rWAxr23ZNx6oFCenss89KaMZsTOqbTyWGTmGKE5jiP17CTRu5hBi7C0BfJpNMfel3rkflYGiRiev-kcl39OO2uQ1B0PHDaA=s800",
+      "path": "context/sfc-soft-computing/incoming/student-materials/images/old-57-image-002.png",
+      "bytes": 35644,
+      "sha256": "fa3743f7640339313bf289cc4fbe17f8d27740d699c4a310f452ec38ae5536f2",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/sfc-soft-computing/incoming/student-materials/old-57--sfc-optimalizacni-algoritmy-inspirovane-prirodou-zakladni-principy.md"
+      ],
+      "paths": [
+        "context/sfc-soft-computing/incoming/student-materials/images/old-57-image-002.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg2PeFsd3ASU8wwI20VEgMDCDApttr89bbXbgBNq31RWikIPd8yPn31RzBLzfgFZQi2zYXb961XtRtW7KOG0JtcS2WZorFK7gLNb9pCQFkRaJtzlh6L5gqFLuArRTieGPhgsenEFghmoFY1zrgxRcuvWE5XogTGhQNUNaQ=s800",
+      "path": "context/sfc-soft-computing/incoming/student-materials/images/old-58-image-001.png",
+      "bytes": 79193,
+      "sha256": "bef94c4654f8e5d42e6f64fa9f35389572105799dc1afe89644c987cb3471f85",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/sfc-soft-computing/incoming/student-materials/old-58--sfc-fuzzy-mnoziny-a-fuzzy-logika-fuzzy-rizeni-fuzzyfikace-inference-defuzzyfikac.md"
+      ],
+      "paths": [
+        "context/sfc-soft-computing/incoming/student-materials/images/old-58-image-001.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg2_btuBTGLJ01D4ZsG4-KVN6_BKd45W9kQJxF__OMfiXS6j4nm2swJbGsbE5kY3Dec6q61zKDUIT6iqUc_cCqjbbHjiqBo-DJ5Kc_nLrUc6BGoCZ2rfiWY8B9Kgs1cjTczvkKxOSgciiUyZjEkI9Uxgh5oHysw6JfPFdQ=s800",
+      "path": "context/sfc-soft-computing/incoming/student-materials/images/old-58-image-002.png",
+      "bytes": 26776,
+      "sha256": "11ddbece5ffc471fee288b4b9ea63d4c043a4714e23fb8a74bce558417c2f496",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/sfc-soft-computing/incoming/student-materials/old-58--sfc-fuzzy-mnoziny-a-fuzzy-logika-fuzzy-rizeni-fuzzyfikace-inference-defuzzyfikac.md"
+      ],
+      "paths": [
+        "context/sfc-soft-computing/incoming/student-materials/images/old-58-image-002.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg261gatsSuWlQO9Rs-KArtZ7yeQsWICiTMQyl7u-BPkan_Qmwr0CAE2E41bBrXWxumC2rqyf0rKIfNPawVMkkOD6BMexB-L2ZhbZDhH8QOGdP-kmcY_5N83GuJoWcr8k2tUuHQCiqi3E-SHemcEVG9dY8KeCWsp1cTlOQ=s800",
+      "path": "context/sfc-soft-computing/incoming/student-materials/images/old-58-image-003.png",
+      "bytes": 55241,
+      "sha256": "9fc0dd028875bc0bba8ac927a46a8bed9799bf6ba3ba741ad6c3f2eb705a4486",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/sfc-soft-computing/incoming/student-materials/old-58--sfc-fuzzy-mnoziny-a-fuzzy-logika-fuzzy-rizeni-fuzzyfikace-inference-defuzzyfikac.md"
+      ],
+      "paths": [
+        "context/sfc-soft-computing/incoming/student-materials/images/old-58-image-003.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg3oQ4uiclsafMuS9NPunwn1jLluu8UGRHlouN6Wl-fdpLuR-NeLW2W8RtXkekSjYPdgoSwc9oShyPPFTNhaHOUhNzPvo8f2Izf_srFMe1_JZ-IbFKJn_goNC4vJlQRqUhoJcezR-4iuK1edvly2zgRSKKe9sIPeLps=s800",
+      "path": "context/sfc-soft-computing/incoming/student-materials/images/old-58-image-004.png",
+      "bytes": 50069,
+      "sha256": "af587c5a7f19542c8631d305d880f511b2c5ed87348574b42d6b1b1284d7513e",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/sfc-soft-computing/incoming/student-materials/old-58--sfc-fuzzy-mnoziny-a-fuzzy-logika-fuzzy-rizeni-fuzzyfikace-inference-defuzzyfikac.md"
+      ],
+      "paths": [
+        "context/sfc-soft-computing/incoming/student-materials/images/old-58-image-004.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg3o6rnkR-QtIwac805URiA6jgZbvXSsfcO49ZSEytsaxkJAVBU1uwbhQq9FOlPRM6tS6XpksARoWdEZLOT-kzqAW9oyf915A2PZCi1Pk4UUXvooFsml8f0qXVEy6T7MDIRrKmkuHWZfK16wJBcROJLVfY9eIsV178MwxA=s800",
+      "path": "context/sfc-soft-computing/incoming/student-materials/images/old-58-image-005.png",
+      "bytes": 18196,
+      "sha256": "b3db6eeebad663577da90355fa7291242aad9df0ab26c4fff1798a24e5fc3e8d",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/sfc-soft-computing/incoming/student-materials/old-58--sfc-fuzzy-mnoziny-a-fuzzy-logika-fuzzy-rizeni-fuzzyfikace-inference-defuzzyfikac.md"
+      ],
+      "paths": [
+        "context/sfc-soft-computing/incoming/student-materials/images/old-58-image-005.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg31CvaMrPfa1AHXqVXaXguKI1V3jRS33DiHgwcjdHFGL1yCIeJ9Y3P0EkHEZbK6f6lPtjEwdcJ8IvfL4U2z6KJnD0LzkzzQh7ESVqdhVoqpw9xtC3N_EyAbxvwg5qKDXt-P00dbiiBBxZdbUMx0Nx63PiKhWihKY-M=s800",
+      "path": "context/sfc-soft-computing/incoming/student-materials/images/old-58-image-006.png",
+      "bytes": 110681,
+      "sha256": "b18073c285b7a5471769584d2c971b138d277bac8c33bcf75da196681d50bc89",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/sfc-soft-computing/incoming/student-materials/old-58--sfc-fuzzy-mnoziny-a-fuzzy-logika-fuzzy-rizeni-fuzzyfikace-inference-defuzzyfikac.md"
+      ],
+      "paths": [
+        "context/sfc-soft-computing/incoming/student-materials/images/old-58-image-006.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg2S10oa2qEgUdRlDBW4c1ma4QwfFyt-pwC9jXXAwAKKWOUht75O99rEQXpmgUuJiiYnyteup67CnSeYXDWd1IzigK4XGYokxO8JwheBmC-YDb0-YRI7c_SQZf79ExUkTLu4iXXDctQd_hy_UfFoXCm8AUNmoZNV2Ug=s800",
+      "path": "context/sfc-soft-computing/incoming/student-materials/images/old-58-image-007.png",
+      "bytes": 84596,
+      "sha256": "ce8161658c97700ce0b956fef930d20420cda47b0bfd2ca9167878e7984c2fd0",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/sfc-soft-computing/incoming/student-materials/old-58--sfc-fuzzy-mnoziny-a-fuzzy-logika-fuzzy-rizeni-fuzzyfikace-inference-defuzzyfikac.md"
+      ],
+      "paths": [
+        "context/sfc-soft-computing/incoming/student-materials/images/old-58-image-007.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg0Uq3jRNspMME7LbWpQ8OW2Y2NQ9PSs4ZTSSfcri-o4ijo5NIGdLdh2BYS3wTvyJPtFAun0va4iBM0OwL6ZR-1JQNBq0aGbaJMOVZEqj1wJXanp2H7l0gr51GR_V1oiDHpG6AQAcyY6XpodXasUhatEpZ1MEoCOH5hwHQ=s800",
+      "path": "context/sfc-soft-computing/incoming/student-materials/images/old-59-image-001.png",
+      "bytes": 246644,
+      "sha256": "a9cd3af739aec0dac2cd8bb3964ba7a51869a2fabc0dde4530153d83448a7180",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/sfc-soft-computing/incoming/student-materials/old-59--sfc-hrube-mnoziny-definice-aproximacni-prostory.md"
+      ],
+      "paths": [
+        "context/sfc-soft-computing/incoming/student-materials/images/old-59-image-001.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg0ruN3nMpaE7Ioh7X5ExCydkH1w1sF9c1eIfsXyB1Xk-4z-ZTSZPJ2S08bPq_-ofrq2U33aEMhW8tjdqCuW51My4k5El6LZVFBBQxGErA5RSKTQ9FnKYxKVNfqgqy8WIqIuzcORPTFhAUbYJM8IZA7AsVGaMWa0g3aUuw=s800",
+      "path": "context/sfc-soft-computing/incoming/student-materials/images/old-59-image-002.png",
+      "bytes": 90971,
+      "sha256": "7d2438f6a692625436ddeb53b83206408aac4af36f029461b66d4d3fc3ba0286",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/sfc-soft-computing/incoming/student-materials/old-59--sfc-hrube-mnoziny-definice-aproximacni-prostory.md"
+      ],
+      "paths": [
+        "context/sfc-soft-computing/incoming/student-materials/images/old-59-image-002.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg1hj89siW6HvUafHtK1yRF4_6IpaORIiJgSQX_WYzUn7PgTkpHcIt22SDczZvpSnVX-IYp451CccjAPQ9cndg1EHD1G9gOg16XzMA-oC3Ph3h0aSMk_zrityiXtZZ9r1o3PTdnNC2B7mIJzqKaCTzTL2lcHGrcShvM=s800",
+      "path": "context/sfc-soft-computing/incoming/student-materials/images/old-59-image-003.png",
+      "bytes": 71178,
+      "sha256": "a922aeff3679347d2d8003b66766b6cebb0e09bf5bea7b962cce66a2b8d0e8a8",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/sfc-soft-computing/incoming/student-materials/old-59--sfc-hrube-mnoziny-definice-aproximacni-prostory.md"
+      ],
+      "paths": [
+        "context/sfc-soft-computing/incoming/student-materials/images/old-59-image-003.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg0HmFNl5pkFfavlNKNghAlC0NC0fnH7xQ2UapC_v-iVIxQCxCSkgsYLtWZfHDZUzHwE2wa5Wf7Cm4UTOoF01D1Dv00xDZlA_t8ELaKFdlZbWiv8BVWYpwbLNCEpv-fjVysRGI-vqOEDE6nGSHejXO8p0vnMWbETzb2WIA=s800",
+      "path": "context/sfc-soft-computing/incoming/student-materials/images/old-59-image-004.png",
+      "bytes": 25606,
+      "sha256": "25def784ccf875dc5258eb083a1721c457e5aa349040d117c99135ee56a8ab59",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/sfc-soft-computing/incoming/student-materials/old-59--sfc-hrube-mnoziny-definice-aproximacni-prostory.md"
+      ],
+      "paths": [
+        "context/sfc-soft-computing/incoming/student-materials/images/old-59-image-004.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg0TIUs1DDO8l58F880yxtUZAhlOlUR_Oy86sdOYKUGdNJtyviw6HrrHDg88e23xAjeMXDzvWVd5hGY0FF4JFcDgpcTXi6_vomexCc73COfq5wFwpN_25dPYXpm8qGy2P7qcw1w1m-2J4aAj74JBaexMgRdN7vE4Xnw=s800",
+      "path": "context/sfc-soft-computing/incoming/student-materials/images/old-59-image-005.png",
+      "bytes": 60585,
+      "sha256": "b8b24b97452529ff9e9a730dc6a3e48895601d77fa677be65ac68204dc08366a",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/sfc-soft-computing/incoming/student-materials/old-59--sfc-hrube-mnoziny-definice-aproximacni-prostory.md"
+      ],
+      "paths": [
+        "context/sfc-soft-computing/incoming/student-materials/images/old-59-image-005.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg0t2e4Jq7_8IPQkK0H2210sk0eXnWNhSD1w2D9Y_kPw5cbioB8u1RzEdioHZFVZImXJAaeCcVxXIE6buwSHadOeLABSHKyf_Y1LwM8KfFyfXqPyJQVfQQQOU9OpJk72D7Ry4fkAo6k3Pp2A4TvuS3kwUIVHFOhDdHc=s800",
+      "path": "context/sfc-soft-computing/incoming/student-materials/images/old-60-image-001.png",
+      "bytes": 43239,
+      "sha256": "907e755f2381be91eb7d2ca9df5fcd6ee644b9f67bcc8b81f1c6a44932c91ca3",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/sfc-soft-computing/incoming/student-materials/old-60--sfc-chaos-chaoticke-reseni-bifurkace.md"
+      ],
+      "paths": [
+        "context/sfc-soft-computing/incoming/student-materials/images/old-60-image-001.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg0Ml-mNCpfd36EFMwoeyp4_HfUb5mapwv-fH4K0OoRQ5w-0NY6uEthFstI7urUzztYS0N0762E-apQ9ceWJ3OWJs3zWIBjBGVXFPb48Xq-WAVa_rQ2si2m5ekE15M8cZJK309Zxhl6caJPXQqYuQAr76YVggwN3wSnf3A=s800",
+      "path": "context/sfc-soft-computing/incoming/student-materials/images/old-60-image-002.png",
+      "bytes": 58181,
+      "sha256": "259dad944ecb74c9647f2c8a65d0d1c31fea87803ba98b5cd9e17902b71543d0",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/sfc-soft-computing/incoming/student-materials/old-60--sfc-chaos-chaoticke-reseni-bifurkace.md"
+      ],
+      "paths": [
+        "context/sfc-soft-computing/incoming/student-materials/images/old-60-image-002.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg3UDR8NVwY6O7N9KaSDq5V0V_nMrImNnER5GRfrjJN04IxMG5ysimU672ZePsIgCvgTitMsXGLW4yJT8IEY5VnSSaHCAaD5vJ3JIbUwqUkC578nOhvIbz8VA12T0gnHvO-csXIfolvvzTlXEdJZ8XiYvemgmkXO_y2C3A=s800",
+      "path": "context/sfc-soft-computing/incoming/student-materials/images/old-60-image-003.png",
+      "bytes": 34805,
+      "sha256": "c152fa48101f162342a2449b0200511235f111edf4799e99656923388f2a7adb",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/sfc-soft-computing/incoming/student-materials/old-60--sfc-chaos-chaoticke-reseni-bifurkace.md"
+      ],
+      "paths": [
+        "context/sfc-soft-computing/incoming/student-materials/images/old-60-image-003.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg19qR3fFsK7Cl2Gf0CGP3br5lUTL9zUD8RdxreB5LvCYiPAhA1gFX-e_N469Dh5AFE0i2oTlgIHFw8f9mQWw6N1s7sNpHb0Y2Dwe6ypSCD6iZo7vVzvnaZbARXmW_DzaGfOghw-1oDeJzz3R0Fm4SPkXSbmy0EDefkxaQ=s800",
+      "path": "context/sfc-soft-computing/incoming/student-materials/images/old-60-image-004.png",
+      "bytes": 23807,
+      "sha256": "0210654740ce141fcb5a3652799a5a18854ee646df85fe03f8d5b65eb5d6bc6a",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/sfc-soft-computing/incoming/student-materials/old-60--sfc-chaos-chaoticke-reseni-bifurkace.md"
+      ],
+      "paths": [
+        "context/sfc-soft-computing/incoming/student-materials/images/old-60-image-004.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg2G_4UOzmxFQUWAEayfmmocvQ_nVeXeRKnFS4F-fwT6FDBtflpgCAXIzhItxXG9A-af5NjupOBNA32Y2-UUxgqHMb5D3mb8SW8e_kviHTlZQsh7MehYWEv4Y9QuoIATUQLk4leyGiFWdEIHpfxZV8GPDl3FNP0o35hBpQ=s800",
+      "path": "context/sfc-soft-computing/incoming/student-materials/images/old-60-image-005.png",
+      "bytes": 45640,
+      "sha256": "c49733757caaac6ad12d5ca5fa7963a6985b8f27fc5b6c536f68c52281201b16",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/sfc-soft-computing/incoming/student-materials/old-60--sfc-chaos-chaoticke-reseni-bifurkace.md"
+      ],
+      "paths": [
+        "context/sfc-soft-computing/incoming/student-materials/images/old-60-image-005.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg2s5zZ1ZaJr43-V8ZfkKP3n9Q4jhwVIHGvFfQLXfWQY1VwYZrlHQ8L1ZNDyUAZ5CnKxAgXxdoeaIblpRTx5PL4hoL1n8jTYN8JWkF2E3C1XsyhgPRFeyzqqttcfSsRkvzaKcYOyss9Hb30m9rzQOnukSJrWXc_RtpCmjQ=s800",
+      "path": "context/sin-control-iot/incoming/student-materials/images/old-61-image-001.png",
+      "bytes": 142960,
+      "sha256": "6f58974cd1483ccbb3a8b055cd0c5d20de3b54deff7dff0f7d8ffc48e8c09dcb",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/sin-control-iot/incoming/student-materials/old-61--sin-prumysl-4-0-kyber-fyzicke-a-holonicke-systemy.md"
+      ],
+      "paths": [
+        "context/sin-control-iot/incoming/student-materials/images/old-61-image-001.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg3D1MnyYP8WXsY-qqUc2FqRL1FO9EiNWA6OsZY_MrM1npdxc220lLH6ubwnazJlZtp6eR8IGmoiT8lFkvPUOlxjHl0zX3htWewi6gklTPjsu8m87GABM7CN_avxXeIKcamBQhoGR4K6_FnXHD0P4ZuaS6FoVB_U9xFGAA=s800",
+      "path": "context/sin-control-iot/incoming/student-materials/images/old-62-image-001.png",
+      "bytes": 9613,
+      "sha256": "f4b53bd00801afd2c0b38d5cfaf86b4df5a0140f1fb777e63c449b5b0c720b1e",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/sin-control-iot/incoming/student-materials/old-62--sin-architektury-ridicich-systemu-plc-dcs-scada.md"
+      ],
+      "paths": [
+        "context/sin-control-iot/incoming/student-materials/images/old-62-image-001.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg24Y6-KjLwE5Qe13jBM8tS7rrENsP3F5d3uy1y4lltfAmjTUMzXKAJJfqdLK9TdRTJnQvcy_WsGbjso35O7KowKnCaZNKyIsEZyw2WrYqmQlx3xACUcgNGVhoXoMrhne6G_9gfX-WSHrvjwfhZx5L41z0qZLvq32-wyvA=s800",
+      "path": "context/sin-control-iot/incoming/student-materials/images/old-62-image-002.png",
+      "bytes": 13718,
+      "sha256": "02c9dc19fe8b63d9da6ed2c7b3792df1ed3e50b32098e7ced1862fb12e698870",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/sin-control-iot/incoming/student-materials/old-62--sin-architektury-ridicich-systemu-plc-dcs-scada.md"
+      ],
+      "paths": [
+        "context/sin-control-iot/incoming/student-materials/images/old-62-image-002.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg2Oz6gje5WUuVPXD5vyfN0-cXKCsX81nlLZqDGHSWsdsPnXFqAywO_gjUzq6Y4nhU5j0d3h95US87WxYKtqklkQ4IA1OhtkRnWuMi19hURT0tUD1TPkuyp3qR0h0R7zFXObtujqhPprTtiCwxBy7kXnihltxMFf9rZT1g=s800",
+      "path": "context/sin-control-iot/incoming/student-materials/images/old-62-image-003.png",
+      "bytes": 21590,
+      "sha256": "bf647e92501d68e01ce9d387db89c48c66c5ae7eae69ee5b098474d5c2a9d6c8",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/sin-control-iot/incoming/student-materials/old-62--sin-architektury-ridicich-systemu-plc-dcs-scada.md"
+      ],
+      "paths": [
+        "context/sin-control-iot/incoming/student-materials/images/old-62-image-003.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg2qumqm-YradnH3sulvORmdoLs0jLhuTNUsKTD-UNsCwKZ7n85wzS48hy6TX4XmW4XfuxouxHHBvXqb3bK0XsE20QjfZzRYHqZFKRSQIoQzIKVBoUjjCU7BEKZLpBqlIEmAFeLwZVpA39IuvgG9Up5BWFmALiudQ0WPAQ=s800",
+      "path": "context/sin-control-iot/incoming/student-materials/images/old-62-image-004.png",
+      "bytes": 19949,
+      "sha256": "8170c56be6bd4a154a0617dc7914cbcc422083a6c222d9ddd1408ba4bfcfe27c",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/sin-control-iot/incoming/student-materials/old-62--sin-architektury-ridicich-systemu-plc-dcs-scada.md"
+      ],
+      "paths": [
+        "context/sin-control-iot/incoming/student-materials/images/old-62-image-004.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg2BFnpxdEFamISNVQBrpTgHNN79rBu2mNpg4WP-v1fDlI1umgN5gaU5zE2tqBs6xdUwNR2seS_ucImD5KqMSxLWfsssS-GSGaXEf4XxD6lxvXQC7nxvbmDVo8nY2xM9PiJXISwd8W51EPJw4G1YRO0AggyAn1ecJ3nuFg=s800",
+      "path": "context/sin-control-iot/incoming/student-materials/images/old-62-image-005.png",
+      "bytes": 21880,
+      "sha256": "cb6417d27066973f50f345c183ce886212bca92064d46cb04564987a7acd042d",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/sin-control-iot/incoming/student-materials/old-62--sin-architektury-ridicich-systemu-plc-dcs-scada.md"
+      ],
+      "paths": [
+        "context/sin-control-iot/incoming/student-materials/images/old-62-image-005.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg1i5JLU6F6s1CLYXzG7hX9fzlCS3jHMJjTASXJ5HKI9BKnP5WnMgJibeyRH0gc2uYYOx2Y8mjaN6QCKxCtN_x4a36tBe-Ir-3DCPrTd1jHPrQ5GIPYsFAu_3Eg3MMs_8XmTEDLEkd5zLaX2dop-r29DDl5lQXz9rXAiFA=s800",
+      "path": "context/sin-control-iot/incoming/student-materials/images/old-63-image-001.png",
+      "bytes": 456511,
+      "sha256": "2e8dcee43eab2e0a8e1464b64f14dbca240d6611b00270e9577a6176c4bb3c96",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/sin-control-iot/incoming/student-materials/old-63--sin-modelovani-a-programovani-distribuovanych-ridicich-systemu-podle-iec-61499.md"
+      ],
+      "paths": [
+        "context/sin-control-iot/incoming/student-materials/images/old-63-image-001.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg0AgcA1NS5JGtIVN4Mc0fUVD5s3ESTU2iHLtOOQHVk32n9-FInS5zDWmPWQWWoQD5DNfkjw30G0mfVV6RPfbgM9q-P9gyzjbz7aIJLAn2fGsqk9adV3JHTm1gxCN4jocrHQDCdT2ElRzk8um7q8LQr8cPrMABu76Xtj8g=s800",
+      "path": "context/sin-control-iot/incoming/student-materials/images/old-63-image-002.png",
+      "bytes": 166539,
+      "sha256": "4356f5b7b6900c340226f319847b6979bb61c629c6aee5c66be29af1c3919ba0",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/sin-control-iot/incoming/student-materials/old-63--sin-modelovani-a-programovani-distribuovanych-ridicich-systemu-podle-iec-61499.md"
+      ],
+      "paths": [
+        "context/sin-control-iot/incoming/student-materials/images/old-63-image-002.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg3BztECIC38K4JfTHyLEXwqqs9bZWh6TJUUhai9zbEmzMvOaV0mge0k1u3tCgSFvfujNjHFUIFWhPqN6B5bh801clFBYVr_tsNvBQyHRM8-Scee1gGJhZW00o7vXU8UGuWVwc9M0xT_hr14BHqAAnhGlrHm-b_GvU6fnA=s800",
+      "path": "context/sin-control-iot/incoming/student-materials/images/old-63-image-003.png",
+      "bytes": 193203,
+      "sha256": "c42789c910b9e4b901e913756d8fec47754da328fa76aec9aebdccffbd61fd91",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/sin-control-iot/incoming/student-materials/old-63--sin-modelovani-a-programovani-distribuovanych-ridicich-systemu-podle-iec-61499.md"
+      ],
+      "paths": [
+        "context/sin-control-iot/incoming/student-materials/images/old-63-image-003.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg16UqNxVTOcp9zMTDBaETkckIV4RY8BzrbgujQUwLvYeIkXTU7MgyI4epTz086nFF2JEun4RsuqmfA2zX-bSqsBkVKkDH0aK2JUWbLH1dc9W-SBY7CW7kHX6PrXDDqntQPe4ut8QYOgxFEJ1i5KJeuG7wXAucasfL8_2g=s800",
+      "path": "context/sin-control-iot/incoming/student-materials/images/old-63-image-004.png",
+      "bytes": 280693,
+      "sha256": "64ac7039baf93bf24b467fb873c6527beeece1578c5c07314d2b08511df46e3c",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/sin-control-iot/incoming/student-materials/old-63--sin-modelovani-a-programovani-distribuovanych-ridicich-systemu-podle-iec-61499.md"
+      ],
+      "paths": [
+        "context/sin-control-iot/incoming/student-materials/images/old-63-image-004.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg29XA4J1hi9EBeo_ger9BVMGUwc3-J0rs3xQdEawyzfusoBzcrcc0Asgxa4GFeHpHZZpR9ZURCoD0t2dsfEKkWAr6uAXqbVbh0tfFYZO1peGkgYliQRPwlonuj9uyKRG_mmHfFIMToQ1UMxfdlz3_AeBH7z8WdYVmEi0Q=s800",
+      "path": "context/sin-control-iot/incoming/student-materials/images/old-63-image-005.png",
+      "bytes": 116287,
+      "sha256": "9879b37d013c0ac8d8f63d2ac6b906782e0102c2c218b520847e980aa981507f",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/sin-control-iot/incoming/student-materials/old-63--sin-modelovani-a-programovani-distribuovanych-ridicich-systemu-podle-iec-61499.md"
+      ],
+      "paths": [
+        "context/sin-control-iot/incoming/student-materials/images/old-63-image-005.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg16Lc6_q1naNmYHdd9nuV4Im3SckbJ79SEeKvNUGk5B-Qbz1qmuAn96kudEmG27Zag9A43U5c3pB6dpKLyDjY-Aga7hTLMVaKoDXjwfhpQtK0Ls0xy8QFyzxMX0sDEQ9l2Z7lWVFJ2R6g0rcThGoN6lO4wF9zDGWQ9CpA=s800",
+      "path": "context/sin-control-iot/incoming/student-materials/images/old-63-image-006.png",
+      "bytes": 185520,
+      "sha256": "3e4e27d172e9ec010fa126fefb464524400409518cc053c8c0eff601437e3628",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/sin-control-iot/incoming/student-materials/old-63--sin-modelovani-a-programovani-distribuovanych-ridicich-systemu-podle-iec-61499.md"
+      ],
+      "paths": [
+        "context/sin-control-iot/incoming/student-materials/images/old-63-image-006.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg3-ZJFhhsLKL8DCWYtGzqvCiKZ-30mWPGJSYjmhq7rltxPiwJ5IEfuKGNvW14UUrQN0VtlnJHnbnsHSr8zNFfzUc-vcJb0cqN5zq7oTZnysqedmDeAujDr6Q6OBkyWoyWa6B91jKP1E0ZiM8IkAw8hR5zomt4z_4C8=s800",
+      "path": "context/sin-control-iot/incoming/student-materials/images/old-63-image-007.png",
+      "bytes": 314399,
+      "sha256": "f57718adc238045f8ad3b637e64b8ca6e3db0973fc9b65a80911e746d2b67c5c",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/sin-control-iot/incoming/student-materials/old-63--sin-modelovani-a-programovani-distribuovanych-ridicich-systemu-podle-iec-61499.md"
+      ],
+      "paths": [
+        "context/sin-control-iot/incoming/student-materials/images/old-63-image-007.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg0zPcVDWUmR4ea0Ne62chQIf2zu4vFZI9UN_FhKyc078BT6ozPOXGZZQj5zpESJTDXI3MAVInhBfghArLzLMCQRRCiNUJ-RTWy4YJ8WIbnyovFzqmq8dIw5AnQTJ6p9nfDdH1ihHjzuaQSy_Saq8E9JMjA9XuNN3mPwFw=s800",
+      "path": "context/sin-control-iot/incoming/student-materials/images/old-63-image-008.png",
+      "bytes": 282416,
+      "sha256": "f6036e93ee4072039de98fbfdc942cef1a1e366f371f61825f84ae5edec87779",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/sin-control-iot/incoming/student-materials/old-63--sin-modelovani-a-programovani-distribuovanych-ridicich-systemu-podle-iec-61499.md"
+      ],
+      "paths": [
+        "context/sin-control-iot/incoming/student-materials/images/old-63-image-008.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg1p6WmLBjvVPo9jfF9RsDmVmT1Qxolf2-POly0q5OUoUmjGL082JE4Mn0BCaBQgKYxuvoj7eZLfkV017-UQdt383gI0-JLJ6DwXoJ69CuiVtA6rlFOc3XPNlIbmiFPXGDlCZLUlfH2Lh6D1f39e_vTto1wlO9_0bw0=s800",
+      "path": "context/sin-control-iot/incoming/student-materials/images/old-63-image-009.png",
+      "bytes": 174217,
+      "sha256": "db9afbdc6d7cb749e2f5064a04ab8e135b6bf2a9ea5e51bf38a22aec2060c59c",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/sin-control-iot/incoming/student-materials/old-63--sin-modelovani-a-programovani-distribuovanych-ridicich-systemu-podle-iec-61499.md"
+      ],
+      "paths": [
+        "context/sin-control-iot/incoming/student-materials/images/old-63-image-009.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg0S1TRHWDmtLDWTGXVxNGBDlyps4UYEVfep5SbTw2poKON6Bb4INTA8T2F8WMVkY_2TX6zoYUJiVlGt3ayJDjBn6BkBTojcMlTIuQtKmAEjxwlvyME1wHWCzjyb6khfuIYX2QSN7PkAnWJRre18ru_Bwr3dYriHbM3BsA=s800",
+      "path": "context/sin-control-iot/incoming/student-materials/images/old-64-image-001.png",
+      "bytes": 204931,
+      "sha256": "7d01a1eb9ff88136a68bb5d0ebd603c387c90022f76245f53ce55868a6e77ef7",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/sin-control-iot/incoming/student-materials/old-64--sin-principy-a-architektury-iot-protokol-mqtt.md"
+      ],
+      "paths": [
+        "context/sin-control-iot/incoming/student-materials/images/old-64-image-001.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg0kYrgo9dOT009QLnp6lO8C56GSWdNo898nvRMDHge8D12iM3xrd4ZtLV8vQzhPeMUlq7ownPaRtdY4KRjaMBIlyreVBaw0_SHGEDhQf26lp9upFZqkatDp9o-vq1b6bPWmnKFiz7Uf97RXyJh4p-CZs47RMjxJbbKRCw=s800",
+      "path": "context/sin-control-iot/incoming/student-materials/images/old-64-image-002.png",
+      "bytes": 139174,
+      "sha256": "4fc0ead287eb4f45002d67d03cb4cc60a0d6f9a191be4109005e176b66cfffc9",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/sin-control-iot/incoming/student-materials/old-64--sin-principy-a-architektury-iot-protokol-mqtt.md"
+      ],
+      "paths": [
+        "context/sin-control-iot/incoming/student-materials/images/old-64-image-002.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg2-6V3HcIRkfWOIUJgH07xqVRtWP5-g-Jlqsz-UBLs635Y4Fl6CjathzY1RWDJccYBCBr80_mmEbZevx_eh238E3dJG4XBeAjNSEhLUvdNwHCCb3IA02nP2R5pL0wnMalPR85wppjzvsnXzoPQcDJpB8Ox9XpfzOh_rcg=s800",
+      "path": "context/sin-control-iot/incoming/student-materials/images/old-64-image-003.png",
+      "bytes": 185764,
+      "sha256": "a41cc67f427dea18aec20fba0de0b4e8a7308f01dc528c378eb3282114306a10",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/sin-control-iot/incoming/student-materials/old-64--sin-principy-a-architektury-iot-protokol-mqtt.md"
+      ],
+      "paths": [
+        "context/sin-control-iot/incoming/student-materials/images/old-64-image-003.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg2aW9MmNIgpxSFKNPwN7RajoZNLqBQb4stqWxIonh6MmkTYXbX0AOGZvYcO7hCHa4Fy8cEMpkqxsfx0sax9eU28Kz5nHaYxBkddEAlqxaQ5NHVjVZcFFziLQka6eF_1VtlSr4ECRdLt5duMm4PM7ekFxNg7Lgg0EZDUzw=s800",
+      "path": "context/sin-control-iot/incoming/student-materials/images/old-64-image-004.png",
+      "bytes": 46210,
+      "sha256": "7d9368bb4ae016d1780bc5106de54af413aa6db2566dd42096ec7d68fc957e96",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/sin-control-iot/incoming/student-materials/old-64--sin-principy-a-architektury-iot-protokol-mqtt.md"
+      ],
+      "paths": [
+        "context/sin-control-iot/incoming/student-materials/images/old-64-image-004.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg1axIbUZgzdMOn-O69ASE0IFUASClS031I-55fXKvaswUj6ng4W5WcWsh1C8tASteZ1fFQmVeyNH4cKqb_tdBUOoRRZctDL9vkMzTDWf-B4roZWf6LdzI093tGF1d3_VdYku2H1vlbswK5YFAx5spxmul8nLuv0OFBITw=s800",
+      "path": "context/sin-control-iot/incoming/student-materials/images/old-65-image-001.png",
+      "bytes": 38999,
+      "sha256": "95e38b8fd9731d3a8fc125054cd792e4aef67ef0683fef99ef7ead3c60f87790",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/sin-control-iot/incoming/student-materials/old-65--sin-hierarchicke-a-rekonfigurovatelne-ridici-systemy.md"
+      ],
+      "paths": [
+        "context/sin-control-iot/incoming/student-materials/images/old-65-image-001.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg1fKelfC9oNoljZFmAYInge4amsiPv0jUEytRhdWih0bT3bH0CpgEBAaAsOAWb1NCuk-TpDwY1fZC1Rj0GAsHwqjthnEpao3SpRvtaPZ6Godr8lWWCQt9AxPIAWLupnWfcahSXu6mHJOaHz6EWw7AQDa-kmn1d6A2n-RQ=s800",
+      "path": "context/sin-control-iot/incoming/student-materials/images/old-65-image-002.png",
+      "bytes": 51050,
+      "sha256": "986ce41cc8af4aec45c72c3b1beeed7a9bb56ab12aa4b836574efd90857d173a",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/sin-control-iot/incoming/student-materials/old-65--sin-hierarchicke-a-rekonfigurovatelne-ridici-systemy.md"
+      ],
+      "paths": [
+        "context/sin-control-iot/incoming/student-materials/images/old-65-image-002.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg0KBc-xea10YDtXf15rIawFxK8NSE9ygg_3o2OTTOUd_M6FpQ2LAW_xCj9BUHvZw6NvMDdZ8VzyKqC6ld1hKy7adXfiiI6y08wpmpbllFANoOYE4_Gp5wQoBNfLj9uV7ewfYnwV2uEiE5oiU52ZLhuoIAr-gc0ShDzamQ=s800",
+      "path": "context/sin-control-iot/incoming/student-materials/images/old-65-image-003.png",
+      "bytes": 83870,
+      "sha256": "b07af7f3504c1343aca027558639030e600e55075c3a0c033c62004c55feb8da",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/sin-control-iot/incoming/student-materials/old-65--sin-hierarchicke-a-rekonfigurovatelne-ridici-systemy.md"
+      ],
+      "paths": [
+        "context/sin-control-iot/incoming/student-materials/images/old-65-image-003.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg0h8qMopnE-v8EeBEnBh-S-JtmJDbeUITQKFhGRDwKnZ1ZrqDsuWwA6F7hBg-H9ceYX3aktCIWh0McvDxnyOa8HI9Cg6ZlB5tMbr2g7wC_bsnxHcRKFd_SVOH7yYBeWRoU4MJuf1dnosYH3dcYQOeWRfFPkD-yU30AfIg=s800",
+      "path": "context/sin-control-iot/incoming/student-materials/images/old-65-image-004.png",
+      "bytes": 15160,
+      "sha256": "4b66b5b31a0bf77632a084ee0856bc5191d005a5b59bc0ff3bf7462aea2c874e",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/sin-control-iot/incoming/student-materials/old-65--sin-hierarchicke-a-rekonfigurovatelne-ridici-systemy.md"
+      ],
+      "paths": [
+        "context/sin-control-iot/incoming/student-materials/images/old-65-image-004.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg0j_a6V8rxQnEZaSpHemYlMOA6zTzxEu8XnYYQdlBkd60MDMA1MEBKj15OQr9E2MVEh_Cc-S-pBTEs7emdf5JlGW9GZ-yTdpymhrU9JzBr3Alpw65xPLNhpKFspWnNJNKLx9tEWhG24lzrQTDh3gMCNENCaz4frDbzm_A=s800",
+      "path": "context/sin-control-iot/incoming/student-materials/images/old-66-image-001.png",
+      "bytes": 24920,
+      "sha256": "9f3e6651911cbf1488c4249f17c9a1dcd05b290325474db5e6cfce2a28f2dc04",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/sin-control-iot/incoming/student-materials/old-66--sin-softcomputing-a-expertni-systemy-v-rizeni-fuzzy-regulator-posilovane-uceni.md"
+      ],
+      "paths": [
+        "context/sin-control-iot/incoming/student-materials/images/old-66-image-001.png"
+      ]
+    },
+    {
+      "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACMAAAAXCAYAAACBMvbiAAAABHNCSVQICAgIfAhkiAAAAAFzUkdCAK7OHOkAAAHcSURBVEiJ7dVPiE5RGMfxjz9jlBm8EzGj/BnxNuYVyWSlaDbKAgtZkJRsrSzGv51iaaFEWElJSeRfCcnCwoqysMNyIn/eKdQ0Fudcc1y3133xZmF+dbv3PM85z/ne53nuuUxoQv+BunEPY7mr7V/AbEINO+P4Sis2mVxy3h18bgVAqrIwMCN57sCkgjm9OIJqgzgrcBCLipwrjffA6cR+KrFXsdl4mS7haC7OAM5gdgOQTBWcxaq8YwqO4TXmJPZqBNmuOAv54A8xtwRIpvm4j84UZCwaakI2MtXwFidLBN6FYdxuAqaO5ejC89SxEc+ScTsuY17JwDexvsC+GhfwEk/8XNrBuM8PGsDHZLxHKE8ZdQjZXVrgu4utwsutxYmcvw9fot/UaKwLpWoTsrEBe0vCZA37vsD3BkuEnnsar1QfMA0zMZx92vV4n44DOI7RkjCZio6JISzELfSXXKMipHoH9jcJ0RnXLmswZxseFNj7JWXKyEbifTfONwnzSTihF+TsF9EjtMKo8OXm1YPrEeg7zFe8EhpspGDRr3RV6LNM7XiHa3iBLdhXsG4QN35jv4bqwmPNHXrdeIRZfxsG1gm/gzLBKziHNa0AydSLwxo3cx8OYXErQf5Y3wCCHFFCjnFgUAAAAABJRU5ErkJggg==",
+      "path": "context/sin-control-iot/incoming/student-materials/images/old-66-image-002.png",
+      "bytes": 562,
+      "sha256": "1db9da62869543860ebf0b575c8a2c804fef3dd79adf43961a57ff8b93b4e460",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/sin-control-iot/incoming/student-materials/old-66--sin-softcomputing-a-expertni-systemy-v-rizeni-fuzzy-regulator-posilovane-uceni.md"
+      ],
+      "paths": [
+        "context/sin-control-iot/incoming/student-materials/images/old-66-image-002.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg2Mwp8maHliD3D-p7xlCtRap_FQ6TLCsMGSo9lAL-0F_dVh4j0Na1t5eW1GiWtTQ5AnV0VUu7JWZKl8Y3ATPJFQUGadA4Kdme6ORGbtERN5vlg6oSucMFksVgRJrrAXd1F3qZ8igQsDeDzLEnVRE0cGVgdV19TNa69_VQ=s800",
+      "path": "context/snt-simulation/incoming/student-materials/images/old-67-image-001.png",
+      "bytes": 56780,
+      "sha256": "d119fda0627b7c1ae5661f741c6a3cf825512fb4d7016b6b058af3c3c76b1454",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/snt-simulation/incoming/student-materials/old-67--snt-algoritmy-pro-rizeni-simulace-diskretni-next-event-activity-scanning-spojita.md"
+      ],
+      "paths": [
+        "context/snt-simulation/incoming/student-materials/images/old-67-image-001.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg1Ctp8OOW8kv1DSgGxtAxnvKNt-qzhQCkM_0ImRGpGpRgvMb_ThuyHC_J6BR-dJFYv1CkIBrWSamO27hGtFUq4W6E0dblapa28r5lDNknsf943uJIhr5NFsLapGKUEo8i-MPEx2d1qS13JHDL6f8FBlhJGCwO5Tfe1xNg=s800",
+      "path": "context/snt-simulation/incoming/student-materials/images/old-67-image-002.png",
+      "bytes": 98641,
+      "sha256": "043568d0a857a54bed1ba5c9e6614d5563de91537be0f11caf24decfc43cfec3",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/snt-simulation/incoming/student-materials/old-67--snt-algoritmy-pro-rizeni-simulace-diskretni-next-event-activity-scanning-spojita.md"
+      ],
+      "paths": [
+        "context/snt-simulation/incoming/student-materials/images/old-67-image-002.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg2Ps3N5dJSqyuF5Q1YBcc3yFpevXpyvowO0Is64zmo2BN_2yKzOrGVOZhSight4TEo-14pO40GkqweYzpPOAnQHd8f4w_lBa3_1xtkgCpjVCG94IBr6pj6wueSemLsF0yhAR3aq-qn-R3Z5Ldv8EV26QmqQvQg6Qv4=s800",
+      "path": "context/snt-simulation/incoming/student-materials/images/old-67-image-003.png",
+      "bytes": 90764,
+      "sha256": "146a092e342b4c249412cffaa7ee51164174945c1a4d4ae3310c89613bf36a55",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/snt-simulation/incoming/student-materials/old-67--snt-algoritmy-pro-rizeni-simulace-diskretni-next-event-activity-scanning-spojita.md"
+      ],
+      "paths": [
+        "context/snt-simulation/incoming/student-materials/images/old-67-image-003.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg2NBHUfXhuu5Ukl26uAMxb7TfYwv-Erp_CFiQhEXiDFSUOX7nV_i_mp2JSSTYp3X20smnJ3EvIdanadIiJmdQHybcrYINXQTpIbUVtBbGWS3oZEA34As3ncgINKeP5VOHIHGBTypqSeoC9cEdIGgkXq_yWPX3ihYVEPqA=s800",
+      "path": "context/snt-simulation/incoming/student-materials/images/old-67-image-004.png",
+      "bytes": 119117,
+      "sha256": "5cf8a2ff0b186dda8fb3443c3d5d57f4b3a9ff821317e94f7eab494b630f404c",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/snt-simulation/incoming/student-materials/old-67--snt-algoritmy-pro-rizeni-simulace-diskretni-next-event-activity-scanning-spojita.md"
+      ],
+      "paths": [
+        "context/snt-simulation/incoming/student-materials/images/old-67-image-004.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg1z8gQ0MZheGLEMLbFoNh4nQ8ojEjv_30asMwfOliiDZIsmowadhN81z22gPrpsGfd_EGD8KG_B8ONGSkMkf7sldMNOfJUox6jwIKCmA_JhTX05p2QdsUW4vCPVjREeK-IO5NDLwqIthHkIX82J_9hNMox55prbJswU3Q=s800",
+      "path": "context/snt-simulation/incoming/student-materials/images/old-67-image-005.png",
+      "bytes": 76823,
+      "sha256": "df250b2373d77b3d867c2dc5c654478643d9ea48c3d13aaca2643c2d7d71b1e1",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/snt-simulation/incoming/student-materials/old-67--snt-algoritmy-pro-rizeni-simulace-diskretni-next-event-activity-scanning-spojita.md"
+      ],
+      "paths": [
+        "context/snt-simulation/incoming/student-materials/images/old-67-image-005.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg3Eg8ZVgO05dY2rJZyeqhyAhrTmtcuw5evkh7_-LceE58uo5FfDhV8_3eE3fuW_Y-FYZqG-gsuikxeQdxdgdiJmWO-RA4XkhYlI-jMb969ncBK3EqQnLX5hZD8xyslychPH_HR5ECZJeFtY8q7fXVMw0_42icNrkGqo6w=s800",
+      "path": "context/snt-simulation/incoming/student-materials/images/old-67-image-006.png",
+      "bytes": 19773,
+      "sha256": "e767661aa7f7a8e0211125ef3d04541f7a1d30811ceab5dca90244c93f1d50a6",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/snt-simulation/incoming/student-materials/old-67--snt-algoritmy-pro-rizeni-simulace-diskretni-next-event-activity-scanning-spojita.md"
+      ],
+      "paths": [
+        "context/snt-simulation/incoming/student-materials/images/old-67-image-006.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg2e0Y5fYnMRKvLlL2Yc1jqUPfWYTpyRj1PeZNa3jNoOU8kHtQeDv5hL6hHA5pxccZZnyrOklu0IkFdb-AKe1UlOlud20YbQW6OeXpGZMsYDnm6DsU63cud2M8RKA2m4HFVI5NHh3q-gRBVbDpYurZo0dCtozR52VZwI8w=s800",
+      "path": "context/snt-simulation/incoming/student-materials/images/old-67-image-007.png",
+      "bytes": 22797,
+      "sha256": "8ab876826d82c0680f13ab6921ed51d2fbc973a6b8ef1029fc2bf65ac311aa6f",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/snt-simulation/incoming/student-materials/old-67--snt-algoritmy-pro-rizeni-simulace-diskretni-next-event-activity-scanning-spojita.md"
+      ],
+      "paths": [
+        "context/snt-simulation/incoming/student-materials/images/old-67-image-007.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg1KTE758et7Cxf4iHBTCPTLXgGgkMFnvTRVya9KsUE9Mw_Lw06OOA38eXBbavltDhG6vYZqPaKIRRapLvc6rKk5rBQ5DnwdsqfNTetw3_25BZtjVpInetH-uQ7EtnSlOt6M1K4PJ-OdcgEoXm7d2O7w990k7mFz30KjPw=s800",
+      "path": "context/snt-simulation/incoming/student-materials/images/old-67-image-008.png",
+      "bytes": 157430,
+      "sha256": "396038d10ee127e3ffe96beabe8efeee8193f28dacdc5168097118d42ef61b55",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/snt-simulation/incoming/student-materials/old-67--snt-algoritmy-pro-rizeni-simulace-diskretni-next-event-activity-scanning-spojita.md"
+      ],
+      "paths": [
+        "context/snt-simulation/incoming/student-materials/images/old-67-image-008.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg0XdoS-xJmWOmqu6d671OTf9IzKTaHOGgaqBFp2wG8-UwdgrmZugCX8aM8nrP-Taaugi9Y789Cvleujt5PTxG4Oz8nC7HWO5YJV2tmgB97uMkWTXcz3sp4artjFrKAsnQywn8_KzRf7FiFLWUEPPIX0qLbtxDlgLRC4TQ=s800",
+      "path": "context/snt-simulation/incoming/student-materials/images/old-67-image-009.png",
+      "bytes": 141198,
+      "sha256": "e3e407b2fdebe15590d7c8bfaa10b0971ed497b508ef7ce04b759e2f132c0f4a",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/snt-simulation/incoming/student-materials/old-67--snt-algoritmy-pro-rizeni-simulace-diskretni-next-event-activity-scanning-spojita.md"
+      ],
+      "paths": [
+        "context/snt-simulation/incoming/student-materials/images/old-67-image-009.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg2sPq6L5o3LnJffUL_gHp3BayBI6U28aYX8NI2rZOFPB50uZdcbQoY1Y9IYEBl-zMKwxq-_CHXKUU4Uo1gN72OwRLXVdyA89-IwBMuUKMs-jK9IDcAQb94DMjs-rmvVFHD2PEP-eqd_A5enefqq_aWIYUIhV8vLcLtpnw=s800",
+      "path": "context/snt-simulation/incoming/student-materials/images/old-67-image-010.png",
+      "bytes": 130664,
+      "sha256": "8bfb75160477bbe87dbe4e9b580ee79cdbe458f1f0142bc87d2cf42c497007b2",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/snt-simulation/incoming/student-materials/old-67--snt-algoritmy-pro-rizeni-simulace-diskretni-next-event-activity-scanning-spojita.md"
+      ],
+      "paths": [
+        "context/snt-simulation/incoming/student-materials/images/old-67-image-010.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg2SVP-sUB7RzmuabOTgwbVUx_z8YfcNGrrBmHQP9pwDFV96GBtgkIRTeuV5nPbOAD2R-5kocir9lg6xm6QVlQZuPDfyG1cWfHlCkfEdjYFrvAjTCR7Erd9HoEoSV27OU0PzRDlp1ZSuTVhTiCYv7QnwcaCtYLahdtY=s800",
+      "path": "context/snt-simulation/incoming/student-materials/images/old-67-image-011.png",
+      "bytes": 41197,
+      "sha256": "f3085ea045bbc34d19cff93d5aa95b858bed21ad010f19fae28dacff851ff2ac",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/snt-simulation/incoming/student-materials/old-67--snt-algoritmy-pro-rizeni-simulace-diskretni-next-event-activity-scanning-spojita.md"
+      ],
+      "paths": [
+        "context/snt-simulation/incoming/student-materials/images/old-67-image-011.png"
+      ]
+    },
+    {
+      "source": "https://docs.google.com/u/0/docs-images-rt/ABaEjg2ytwcDFR6hRLFILNCKxrEHFY5CDR77Fs2i1nE25syxGOg0Kv_6eUW-vYGlWoZZ0OdkwM_FW4720h6INuBHeK8ySPBYwHI7Nwkcww1bsjZbfShqXF2sVHk_pf8olu8E2EJ4Z7DEiqjiKpbRKCvOpG_jrBU05WFCsKM=s800",
+      "path": "context/snt-simulation/incoming/student-materials/images/old-67-image-012.png",
+      "bytes": 363569,
+      "sha256": "d19a4ec2a6bec83e9863358a2c5d9ed4c60f805c5b23565c832814624acb29ef",
+      "contentType": "image/png",
+      "usedBy": [
+        "context/snt-simulation/incoming/student-materials/old-67--snt-algoritmy-pro-rizeni-simulace-diskretni-next-event-activity-scanning-spojita.md"
+      ],
+      "paths": [
+        "context/snt-simulation/incoming/student-materials/images/old-67-image-012.png"
+      ]
+    }
+  ]
+}
